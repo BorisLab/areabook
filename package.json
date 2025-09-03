@@ -1,0 +1,41 @@
+{
+  "name": "areabook",
+  "version": "1.0.0",
+  "main": "index.ts",
+  "scripts": {
+    "start": "expo start --dev-client",
+    "android": "expo run:android",
+    "ios": "expo run:ios",
+    "web": "expo start --web",
+    "build-db": "node ./build-db.mjs"
+  },
+  "dependencies": {
+    "@expo/cli": "^0.24.20",
+    "better-sqlite3": "^12.2.0",
+    "expo": "~53.0.20",
+    "expo-asset": "^11.1.7",
+    "expo-device": "~7.1.4",
+    "expo-file-system": "^18.1.11",
+    "expo-linking": "~7.1.7",
+    "expo-splash-screen": "~0.30.10",
+    "expo-sqlite": "^15.2.14",
+    "expo-status-bar": "~2.2.3",
+    "expo-updates": "~0.28.17",
+    "fuse.js": "^7.1.0",
+    "lucide-react-native": "^0.542.0",
+    "nativewind": "^4.1.23",
+    "prettier-plugin-tailwindcss": "^0.5.14",
+    "react": "19.0.0",
+    "react-native": "0.79.6",
+    "react-native-paper": "^5.14.5",
+    "react-native-reanimated": "~3.17.4",
+    "react-native-safe-area-context": "^5.4.0"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.25.2",
+    "@types/react": "~19.0.10",
+    "tailwindcss": "^3.4.17",
+    "typescript": "~5.8.3"
+  },
+  "private": false
+}

@@ -1,0 +1,56 @@
+{
+  "expo": {
+    "name": "Areabook",
+    "slug": "areabook",
+    "version": "1.0.0",
+    "runtimeVersion": {
+      "policy": "appVersion"
+    },
+    "orientation": "portrait",
+    "icon": "./assets/images/adaptive-icon-areabook.png",
+    "updates": {
+      "url": "https://u.expo.dev/f982bfe4-6215-475b-b16d-e62817e53d8d",
+      "enabled": true,
+      "checkAutomatically": "ALWAYS",
+      "fallbackToCacheTimeout": 0
+    },
+    "plugins": [
+      [
+        "expo-sqlite",
+        {
+          "useSQLCipher": true
+        }
+      ]
+    ],
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/images/splash-icon-areabook.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "assetBundlePatterns": [
+      "**/*",
+      "assets/db/*"
+    ],
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/images/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "edgeToEdgeEnabled": true,
+      "package": "com.borisinio_delavega.areabook"
+    },
+    "web": {
+      "favicon": "./assets/images/favicon.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "f982bfe4-6215-475b-b16d-e62817e53d8d"
+      }
+    }
+  }
+}

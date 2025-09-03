@@ -1,0 +1,6781 @@
+{
+  "regions": [
+    {
+      "name": "Savanes",
+      "communes": [
+        {
+          "name": "Cinkasse 1",
+          "chefLieuCanton": "Cinkasse",
+          "cantons": [
+            {
+              "name": "Biankouri",
+              "isChefLieu": false,
+              "localities": [
+                "Tonga",
+                "Sawardjoaga I",
+                "Sawardjoaga II",
+                "Gabongbongue",
+                "Kong",
+                "Nambeautibe",
+                "Kalao",
+                "Kangbé",
+                "Kangetchoake",
+                "Yoakpate",
+                "Samomoni",
+                "Gbatemanou",
+                "Mampoate-Moba",
+                "Mampoate Mossi",
+                "Dontougou",
+                "Garo",
+                "Gnapoug",
+                "Kpindjiame"
+              ]
+            },
+            {
+              "name": "Boade",
+              "isChefLieu": false,
+              "localities": [
+                "Boadé-centre",
+                "Ganga I",
+                "Ganga II",
+                "Horiwouri",
+                "Kassou",
+                "Zintango",
+                "Korenzoaga",
+                "Napougo",
+                "Sandoga",
+                "Zoamissi"
+              ]
+            },
+            {
+              "name": "Cinkasse",
+              "isChefLieu": true,
+              "localities": [
+                "Cinkassé-centre",
+                "Kodago",
+                "Tampilego",
+                "Komiloiga",
+                "Karbiega I",
+                "Karbiega II",
+                "Yiego",
+                "Bargone",
+                "Pissosgo",
+                "Silmissi",
+                "Tantchigo",
+                "Segnabin"
+              ]
+            },
+            {
+              "name": "Noaga (Va)",
+              "isChefLieu": false,
+              "localities": [
+                "Gnoaga-centre",
+                "Koupelgou",
+                "Ganga",
+                "Wanre",
+                "Yikoutin",
+                "Bingoula",
+                "Gnoaga-Mossi"
+              ]
+            },
+            {
+              "name": "Gouloun-Goussi (Va)",
+              "isChefLieu": false,
+              "localities": [
+                "Gouloungoussi-centre",
+                "Koknogo",
+                "Zoumbéko",
+                "Kontonyobi",
+                "Koultamssé",
+                "Kodizoaga"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Cinkasse 2",
+          "chefLieuCanton": "Timbou",
+          "cantons": [
+            {
+              "name": "Nadjoundi",
+              "isChefLieu": false,
+              "localities": [
+                "Nadjoundi-centre",
+                "Nadjoundi",
+                "Nadjoundoré",
+                "Pilougou",
+                "Bola",
+                "Timangue",
+                "Balikpergou",
+                "Batpotcha",
+                "Nansongue",
+                "Djéguene",
+                "Matiga",
+                "Boaname",
+                "Nabidjoal",
+                "Monba",
+                "Kouadgangbangou",
+                "Natone",
+                "Bondantchale",
+                "Todjengue",
+                "Nanlogue",
+                "Mambagou",
+                "Pilougou-centre",
+                "Pilougou-Goudo",
+                "Bankatmoaga",
+                "Yarbongbangou",
+                "Nansongue-Palmangue",
+                "Tintodiguine I",
+                "Tintodiguine II",
+                "Babigou"
+              ]
+            },
+            {
+              "name": "Samnaba",
+              "isChefLieu": false,
+              "localities": [
+                "Samnaba",
+                "Babigou",
+                "Gaboni",
+                "Namoudjoate",
+                "Nassiegou",
+                "Safobé Pizosga",
+                "Banbongue"
+              ]
+            },
+            {
+              "name": "Timbou",
+              "isChefLieu": true,
+              "localities": [
+                "Timbou centre",
+                "Yorgou",
+                "Nassable",
+                "Soukoudoume",
+                "Sankargou",
+                "Lonlongou",
+                "Datoulonte",
+                "Nalongue",
+                "Bindantchal",
+                "Tchimbiagbongue",
+                "Karmontongue",
+                "Kponguedjore",
+                "Tabi",
+                "Garo",
+                "Tamondjore",
+                "Kalagou",
+                "Djalontougou",
+                "Kondjore II"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Tone 1",
+          "chefLieuCanton": "Dapaong",
+          "cantons": [
+            {
+              "name": "Bidjenga",
+              "isChefLieu": false,
+              "localities": [
+                "Bidjenga-centre",
+                "Pantogou",
+                "Wakpelogou",
+                "Endegou",
+                "Nakperkangue",
+                "Padoane",
+                "Tambingue",
+                "Naboal",
+                "Touangou",
+                "Gbanwague",
+                "Kamelagou",
+                "Nadiegou",
+                "Kombiabagou",
+                "Dabogou",
+                "Biegou",
+                "Boumone",
+                "Babogou",
+                "Djondjongou",
+                "Ganloré",
+                "Tambimongue",
+                "Kpambone",
+                "Djabargou",
+                "Bouasé"
+              ]
+            },
+            {
+              "name": "Dapaong",
+              "isChefLieu": true,
+              "localities": [
+                "Bogliègue",
+                "Bodjopal",
+                "Boumonga",
+                "Didagou",
+                "Goague",
+                "Kampatibe",
+                "Kpégui",
+                "Kombondjonte",
+                "Komkoaré",
+                "Kombonloaga",
+                "Koutdjoak",
+                "Nalolgue",
+                "Natbagou",
+                "Napiengue",
+                "Tantigou",
+                "Worgou",
+                "Tomone",
+                "Zongo",
+                "Nassablé",
+                "Kountong-bong",
+                "Karsome",
+                "Dapankergou",
+                "Nadégré",
+                "Dalwak",
+                "Koni",
+                "Sibortoti",
+                "Koboato",
+                "Bantamboaré",
+                "Towag-Djoal",
+                "Djakpernague",
+                "Tantigou-barrage",
+                "Kongbane",
+                "Kpakoate",
+                "Kpargou",
+                "Boukougue",
+                "Badoré",
+                "Nagnongou",
+                "Napiembougue",
+                "Djangou",
+                "Kpébona",
+                "Djabargou",
+                "Nakpagli",
+                "Nakorgou",
+                "Karyata",
+                "BabonaI",
+                "BabonaII",
+                "Tangbaré",
+                "Tangbangou",
+                "Dampiong",
+                "Kpendjaga",
+                "Nagbong",
+                "Taninkaog",
+                "Tantoatre I",
+                "Tantoatre II",
+                "Nanoume",
+                "Kambéle",
+                "Tidonte",
+                "Boal",
+                "Sanfatoute I",
+                "Sanfatoute II",
+                "Woualouag",
+                "Djapiéni",
+                "Dalagou",
+                "Gnoumpiong",
+                "Kpong",
+                "Kinkandjengue",
+                "Yemboate",
+                "Kpatchiate",
+                "Nadjou",
+                "Gnoumbong",
+                "Bongongona",
+                "Nagbandja"
+              ]
+            },
+            {
+              "name": "Kourientre",
+              "isChefLieu": false,
+              "localities": [
+                "Kourientré-centre",
+                "Kpatoti",
+                "Dalagou I",
+                "Tchiégle",
+                "Bolimpiegue",
+                "Kpong",
+                "Bougou",
+                "Babigou",
+                "Kama(Communauté peuhl)",
+                "Kpong(communauté yanga)",
+                "Mendankoane",
+                "Kankadjengue",
+                "Kpegbongue",
+                "Natigou",
+                "Yambangbong"
+              ]
+            },
+            {
+              "name": "Pana",
+              "isChefLieu": false,
+              "localities": [
+                "Pana-centre",
+                "Batemon",
+                "Boundjoaré",
+                "Koumbogou",
+                "Kounkoagou",
+                "Koutone Molbagou",
+                "Naloague",
+                "Pana-Bagou",
+                "Pologou",
+                "Tabiele",
+                "Tchindigue",
+                "Tierou",
+                "Wandjoague",
+                "Tambigou",
+                "Ganlore",
+                "Nabangou",
+                "Yok",
+                "Nadiegou"
+              ]
+            },
+            {
+              "name": "Poissongui",
+              "isChefLieu": false,
+              "localities": [
+                "Poissongui-centre",
+                "Bola",
+                "Djakpaga",
+                "Dindengue",
+                "Djassakte",
+                "Sankargou",
+                "Djaglekoine",
+                "Bankadimoaga"
+              ]
+            },
+            {
+              "name": "Toaga",
+              "isChefLieu": false,
+              "localities": [
+                "Toaga-centre",
+                "Tchiarkoumbona I",
+                "Tchiarkoumbona II",
+                "Namongou",
+                "Tanmontchale",
+                "Timanga",
+                "Bounkongue",
+                "Tanlotre",
+                "Napale"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Tone 2",
+          "chefLieuCanton": "Naki-Ouest",
+          "cantons": [
+            {
+              "name": "Naki-Ouest",
+              "isChefLieu": true,
+              "localities": [
+                "Naki-ouest",
+                "Naki-centre",
+                "Farehangue",
+                "Gabongbang",
+                "Naboagbane",
+                "Tanlona",
+                "Kariata",
+                "Datoudjena Logodé",
+                "Kpatchiangbane",
+                "Sintoti",
+                "Tinganyouré/Palate",
+                "Djéwougou",
+                "Dontougou",
+                "Bassoudougou",
+                "Nakorgou",
+                "Wagouhague",
+                "Tchandana",
+                "Nampante",
+                "Namongue",
+                "Nakortantiali",
+                "Nakpali",
+                "Natchion-Koine",
+                "GbalNhague",
+                "Nayengue",
+                "Konkomoni"
+              ]
+            },
+            {
+              "name": "Namare",
+              "isChefLieu": false,
+              "localities": [
+                "Namaré-centre",
+                "Bouyéme",
+                "Biankouri",
+                "Kongobouni",
+                "Kongo",
+                "Kpakoate",
+                "Moba",
+                "Liyatialou",
+                "Yobre",
+                "Kpantetangue",
+                "Nabadjoani",
+                "Tanhali",
+                "Nandjak",
+                "Tchankoukongue",
+                "Mossi",
+                "Yalbongbongue",
+                "Filingbongue",
+                "Sabliani"
+              ]
+            },
+            {
+              "name": "Nanergou",
+              "isChefLieu": false,
+              "localities": [
+                "Nanergou-centre",
+                "Koussongou",
+                "Toutougou",
+                "Séosambiani",
+                "Mordoak",
+                "Namondougba",
+                "Naboulpiogue",
+                "Djapiéni",
+                "Kambéli",
+                "Nayéne",
+                "Babogou Namondougba"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Tone 3",
+          "chefLieuCanton": "Tami",
+          "cantons": [
+            {
+              "name": "Lotogou",
+              "isChefLieu": false,
+              "localities": [
+                "Lotogou-centre",
+                "Mamboulik",
+                "Koukdagou",
+                "Dassoute",
+                "Bagou",
+                "Namongou",
+                "Tampiante",
+                "Poimongue",
+                "Magou",
+                "Nanik",
+                "Dassoute-centre",
+                "Goussiesse I",
+                "Goussiesse II",
+                "Goussiesse III",
+                "Magou II",
+                "Magou III",
+                "Pokpera",
+                "Nagdate II",
+                "Fiankouloukt",
+                "Nagdate I",
+                "Namongue-Yame",
+                "Dassoute-Kounkogue I",
+                "Dassoute-Kounkogue II",
+                "Bafong",
+                "Djamoni",
+                "Barkok",
+                "Dakokdoure",
+                "Tchangui",
+                "Nanik-Pagpo"
+              ]
+            },
+            {
+              "name": "Nioukpourma",
+              "isChefLieu": false,
+              "localities": [
+                "Nioukpourma-centre",
+                "Goani",
+                "Kourdjoak",
+                "Mandime",
+                "Nagré",
+                "Gbatanague",
+                "Nakpatangue Wangante Djamiare Sambona Nampante Gnongou Toulongue Djakpernague",
+                "Nagbangou I",
+                "Nagbangou II",
+                "Yanyane I",
+                "Yanyane II",
+                "Nakpin I",
+                "Nakpin II",
+                "Toumangue"
+              ]
+            },
+            {
+              "name": "Tami",
+              "isChefLieu": true,
+              "localities": [
+                "Tami-centre",
+                "Namountimpiong",
+                "Gbengbentcha",
+                "Kolmati",
+                "Konkongue",
+                "Konkonmongue",
+                "Koukdagou",
+                "Mandjoak",
+                "Nabaogbane",
+                "Nagré",
+                "Natcharé",
+                "Naguiyégou",
+                "Poamongue",
+                "Sabeliani",
+                "Soalmougue",
+                "Tanlogue",
+                "Toupiogue",
+                "Tonte",
+                "Touguibème",
+                "Wangbane",
+                "Koukongbane"
+              ]
+            },
+            {
+              "name": "Warkambou",
+              "isChefLieu": false,
+              "localities": [
+                "Warkambou-centre",
+                "Kolbigou",
+                "Sogoubogou",
+                "Bongdoure",
+                "Tambisgou",
+                "Nabonga",
+                "Badouak",
+                "Kpinkparbagou"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Tone 4",
+          "chefLieuCanton": "Korbongou",
+          "cantons": [
+            {
+              "name": "Kantindi",
+              "isChefLieu": false,
+              "localities": [
+                "Kantindi-centre",
+                "Nabatiga",
+                "Yemboate",
+                "Margba",
+                "Opotigou",
+                "Baganme",
+                "Sanfatoute",
+                "Obitenligou III Namboga",
+                "Bagname",
+                "Kantindi",
+                "Boale",
+                "Gnoumbongou",
+                "Peguidjini III",
+                "Nakolgou",
+                "Naloate I",
+                "Kabilagou II",
+                "Tidonte II",
+                "Tidonte-Momba",
+                "Tidonte",
+                "Kabilagou",
+                "Dakpante I",
+                "Kpeguidjini I",
+                "Kpeguidjini II",
+                "Topienga",
+                "Tchiegre",
+                "Kpambona",
+                "Oubitenligou I",
+                "Oubitenligou II",
+                "Nignassang",
+                "Otchimbiangou",
+                "Dakpante II",
+                "Nadjou"
+              ]
+            },
+            {
+              "name": "Korbongou",
+              "isChefLieu": true,
+              "localities": [
+                "Korbogou-centre",
+                "Tchabigou",
+                "Gbargou-Gbangbagou",
+                "Galé",
+                "Topienga",
+                "Tankomonte I",
+                "Tankomonte II",
+                "Tankpagli",
+                "Tingbangbale",
+                "Tidonte I",
+                "Tiale",
+                "Oulongou",
+                "Tankomonte III",
+                "Afounga",
+                "Boale-centre",
+                "Bagname",
+                "Okankpénan Gbangbangou",
+                "Sanfatoute I",
+                "Dampiégou",
+                "Déguimonle",
+                "Lipiakoule",
+                "Kompibonga",
+                "Kpéguidjini",
+                "Kpatchiade",
+                "Nadjou-Tomonle",
+                "Mitcbiébe-Gbangbagou",
+                "Sanfatoute II",
+                "Tantoga III",
+                "Tantoga",
+                "Nansongue",
+                "Yemkome",
+                "Nagnimaré",
+                "Outoupodougou",
+                "Oubitéligou",
+                "Onabag-Gbangbagou",
+                "Piakoul-Omaa",
+                "Gbangou",
+                "Gondjoaga II",
+                "Groupement-Mossi",
+                "Groupement-Zongo",
+                "Kanlogue",
+                "Kaliyata",
+                "Naloate I",
+                "Naloate II",
+                "Kpendjaga",
+                "Ligbatré"
+              ]
+            },
+            {
+              "name": "Louanga",
+              "isChefLieu": false,
+              "localities": [
+                "Louanga-centre",
+                "Louanga I",
+                "Louanga II",
+                "Tomonle I",
+                "Tomonle II",
+                "Tantoga I",
+                "Tantoga II",
+                "Kalmame",
+                "Nabagou",
+                "Gnobtchade",
+                "Oubiate",
+                "Oubiagou"
+              ]
+            },
+            {
+              "name": "Sanfatoute",
+              "isChefLieu": false,
+              "localities": [
+                "Sanfatoute I"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Kpendjal 1",
+          "chefLieuCanton": "Mandouri",
+          "cantons": [
+            {
+              "name": "Mandouri",
+              "isChefLieu": true,
+              "localities": [
+                "Djatinga",
+                "Donga",
+                "Kpandimagou",
+                "Koula",
+                "Mondofoali",
+                "Pebili",
+                "Sassiega",
+                "Moukaga",
+                "Nakpafoaga",
+                "Taro",
+                "Zongo",
+                "Nannagrigou",
+                "Timbendi",
+                "Djouatou",
+                "Tolongou I",
+                "Tiwoli",
+                "Tola",
+                "Lalabiga",
+                "Tchanfendeni",
+                "Sougoutangou",
+                "Kpantali",
+                "Kpakparga",
+                "Kpakounga",
+                "Inamounfale",
+                "Gniengou",
+                "Djantchogou",
+                "Tindandeni",
+                "Tolongou II",
+                "Bagre-tantcha l",
+                "Bagre-kouampante",
+                "Bagre-tambima"
+              ]
+            },
+            {
+              "name": "Tambigou",
+              "isChefLieu": false,
+              "localities": [
+                "Bantigou",
+                "Barwaga",
+                "Brougou",
+                "Douanli",
+                "Koumpali",
+                "Outchindigou",
+                "Kpengnagou",
+                "Panseri",
+                "Kpentinga",
+                "Tambigou",
+                "Tcharkpanga",
+                "Timmonga",
+                "Wandigou",
+                "Kamou"
+              ]
+            },
+            {
+              "name": "Kountoire",
+              "isChefLieu": false,
+              "localities": [
+                "Ayikpere",
+                "Panga",
+                "Fienga",
+                "Kangounou",
+                "Kokou bossou",
+                "Tchankpe bossou",
+                "Nalakou",
+                "Samti",
+                "Samti bonfossou",
+                "Chiranda",
+                "Namati",
+                "Kounkounkpe",
+                "Danhaka",
+                "Satihigou",
+                "Songbal",
+                "Naboli",
+                "Kountoire",
+                "Kountoire-centre",
+                "Batcheboussou"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Kpendjal 2",
+          "chefLieuCanton": "Borgou",
+          "cantons": [
+            {
+              "name": "Borgou",
+              "isChefLieu": true,
+              "localities": [
+                "Bombemgou",
+                "Saguidjoaga",
+                "Teliga",
+                "Kpentendjoaga",
+                "Borgou",
+                "Bouldjoare",
+                "Enamoufale",
+                "Djabonfale",
+                "Djibonle",
+                "Kontenga",
+                "Yiagou",
+                "Yagmou",
+                "Wogou",
+                "Walgou",
+                "Momba",
+                "Naltenou",
+                "Yanyane",
+                "Natchambonga",
+                "Natongou I",
+                "Natongou II",
+                "Nassieli",
+                "Todjena",
+                "Kpaporga"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Kpendjal-Ouest 1",
+          "chefLieuCanton": "Naki Est",
+          "cantons": [
+            {
+              "name": "Naki Est",
+              "isChefLieu": true,
+              "localities": [
+                "Biagou",
+                "Ganloré",
+                "Galé",
+                "Gabounou",
+                "Bonkoungou",
+                "Gnimbountigou",
+                "Boumbounli",
+                "Nabangou",
+                "Kpatchale",
+                "Kroudjoaga",
+                "Maldjoaga",
+                "Kadegli",
+                "Kpempiagou",
+                "Djatigou",
+                "Fobenga",
+                "Donligou",
+                "Djipientambigou",
+                "Djapiengou",
+                "Djamoitiga",
+                "Djoamon",
+                "Kankangou I",
+                "Kankangou II",
+                "Naki-Est",
+                "Nakpatangou",
+                "Nakpatchale",
+                "Kankampieni",
+                "Nadjoungou",
+                "Boulbenli",
+                "Nambenga",
+                "Nanyibe",
+                "Namoumbaga",
+                "Nanwande",
+                "Nayega",
+                "Napelkangue",
+                "Natare",
+                "Napabagou",
+                "Nayetantchiagou",
+                "Obogou",
+                "Sanlagou",
+                "Santangou",
+                "Sawaga",
+                "Siegou",
+                "Sogou",
+                "Djibolé",
+                "Djambengou",
+                "Batbogou",
+                "Djamombagou",
+                "Tamatigou",
+                "Tangbangou",
+                "Tamondjoare",
+                "Tantchiagou",
+                "Tantchimou",
+                "Tindambagou",
+                "Titiagou",
+                "Wakpelegou"
+              ]
+            },
+            {
+              "name": "Ogaro",
+              "isChefLieu": false,
+              "localities": [
+                "Bonloare",
+                "Bontogbangbangou",
+                "Galbagou",
+                "Galpoli",
+                "Konangou",
+                "Kpempigou",
+                "Kpendjaga",
+                "Kpengongondi",
+                "Namatigou",
+                "Napagou",
+                "Ogaro",
+                "Tambimonga",
+                "Timmonga"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Kpendjal-Ouest 2",
+          "chefLieuCanton": "Pogno",
+          "cantons": [
+            {
+              "name": "Namoudjoga",
+              "isChefLieu": false,
+              "localities": [
+                "Balbiaga",
+                "Bondjodjoare",
+                "Enoina",
+                "Gale",
+                "Digbangbangangou",
+                "Gbandjali",
+                "Gninwoli",
+                "Gninyargou",
+                "Kankandi",
+                "Kakaamomombiagou",
+                "Kompit-bong",
+                "Komgbanli",
+                "Koutidjoaga",
+                "Kpankangouani",
+                "Kpembonle",
+                "Kpembona",
+                "Malgbangou",
+                "Nabatiga",
+                "Nadjouot",
+                "Nadanou",
+                "Nadoungou I",
+                "Nadoungou II",
+                "Nakpie l",
+                "Nalouate I",
+                "Nalouate II",
+                "Nambonga",
+                "Nassagou",
+                "Namoudjoga",
+                "Natchountchale",
+                "Nanissongue",
+                "Oboungou",
+                "Topienga",
+                "Okpabagou",
+                "Pompondjoaga",
+                "Sinangbangbangou",
+                "Sog-bogou",
+                "Tambonga",
+                "Tangbamonte",
+                "Tanloaga I",
+                "Tantambagou",
+                "Tantantcha l",
+                "Tchiamonga",
+                "Tchimbiangou",
+                "Todjogou I",
+                "Tolonkarga I",
+                "Tolonkarga",
+                "Talgamboundi",
+                "Yamadjoaga"
+              ]
+            },
+            {
+              "name": "Pogno",
+              "isChefLieu": true,
+              "localities": [
+                "Banangandi",
+                "Bongona",
+                "Botolonga",
+                "Dielo",
+                "Djagoga",
+                "Djankougli",
+                "Edoga I",
+                "Djibontoti",
+                "Djigniandjoga",
+                "Edoga II",
+                "Egabonga",
+                "Gbamonte",
+                "Gbanga",
+                "Gniyargou",
+                "Kouampante",
+                "Kpembole",
+                "Kpendjaga",
+                "Lidole",
+                "Namounou",
+                "Nansongue I",
+                "Nansongue II",
+                "Papri",
+                "Onandjoua",
+                "Pogno",
+                "Salambagou",
+                "Tankpagli",
+                "Tanloaga II",
+                "Tchimouri",
+                "TodjogouI Tolonli",
+                "Toumporgou I",
+                "Toumporgou II"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Tandjouare 1",
+          "chefLieuCanton": "Tandjoare",
+          "cantons": [
+            {
+              "name": "Bogou",
+              "isChefLieu": false,
+              "localities": [
+                "Bogou-centre",
+                "Tindongou",
+                "Samboune",
+                "Sagou",
+                "Dote",
+                "Nokbak",
+                "Tingole",
+                "Kounkogou",
+                "Djabir",
+                "Kpinting",
+                "Sakle",
+                "Sidjitre",
+                "Dokle",
+                "Loankpongou",
+                "Togorogou",
+                "Nandodani",
+                "Kpimkpark",
+                "Dimangou",
+                "Natomone",
+                "Loambene"
+              ]
+            },
+            {
+              "name": "Pligou",
+              "isChefLieu": false,
+              "localities": [
+                "Mandiare",
+                "Tolong",
+                "Kong",
+                "Pligou I",
+                "Pligou II",
+                "Tanmonga",
+                "Kpantongou",
+                "Nassak",
+                "Tami",
+                "Dabogou",
+                "Djabargou",
+                "Boate",
+                "Barigou",
+                "Tanso",
+                "Konkolone",
+                "Nadouanou",
+                "Tchabongou",
+                "Kpedjak",
+                "Kougli"
+              ]
+            },
+            {
+              "name": "Boulogou",
+              "isChefLieu": false,
+              "localities": [
+                "Boulogou-centre",
+                "Bougou",
+                "Tannabe",
+                "Benbengou",
+                "Gbandjiegue",
+                "Koukbengou",
+                "Kolk",
+                "Nassiegou",
+                "Tambimongou",
+                "Sandongou",
+                "Kounkogou",
+                "Tingbandongou",
+                "Djalogue"
+              ]
+            },
+            {
+              "name": "Nandoga",
+              "isChefLieu": false,
+              "localities": [
+                "Natigou",
+                "Moumouane",
+                "Doungou",
+                "Nadoga-centre",
+                "Margou",
+                "Gangana-konkogou",
+                "Nanlourgou",
+                "Djabargou",
+                "Boak"
+              ]
+            },
+            {
+              "name": "Bombouaka",
+              "isChefLieu": false,
+              "localities": [
+                "Bombouaka",
+                "Djabire",
+                "Djalogue",
+                "Koulague",
+                "Kounkogou",
+                "Soungou",
+                "Tambangou",
+                "Djalere",
+                "Kankangbane",
+                "Kombianbagou",
+                "Koumbogou",
+                "Kounkoare",
+                "Nagbangou",
+                "Nakpakli",
+                "Yenyargou",
+                "Yering",
+                "Kombiambagou",
+                "Tingbandongou"
+              ]
+            },
+            {
+              "name": "Goundoga",
+              "isChefLieu": false,
+              "localities": [
+                "Goundoga-centre",
+                "Kangou",
+                "Tadongou",
+                "Sankpong",
+                "Nannague",
+                "Nassiete",
+                "Nandjoare",
+                "Sounssouri",
+                "Nadjogou",
+                "Biatlare"
+              ]
+            },
+            {
+              "name": "Tamongue",
+              "isChefLieu": false,
+              "localities": [
+                "Tamongue",
+                "Yembour",
+                "Boumpare",
+                "Koundougou",
+                "Nayergou",
+                "Nagouni",
+                "Djapal",
+                "Gnomongue",
+                "Koudjagougoune",
+                "Tambigue",
+                "Nankpangorgou",
+                "Djabiane",
+                "Baritigou",
+                "Bouboumone",
+                "Bouboumiok Tampaklouk"
+              ]
+            },
+            {
+              "name": "Loko",
+              "isChefLieu": false,
+              "localities": [
+                "Loko-centre",
+                "Tigou",
+                "Yoak",
+                "Tomongue",
+                "Kpimbogue",
+                "Gnoukperime"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Tandjouare 2",
+          "chefLieuCanton": "Nano",
+          "cantons": [
+            {
+              "name": "Doukpergou",
+              "isChefLieu": false,
+              "localities": [
+                "Nabine",
+                "Sangou",
+                "Nassiok",
+                "Koitindagou",
+                "Bakosse",
+                "Liek",
+                "Larsiok",
+                "Gbankone",
+                "Doukpolou",
+                "Siguibagou",
+                "Kpembik",
+                "Matougou",
+                "Gbamonna",
+                "Malagou",
+                "Djaringue",
+                "Gbada Kounkogou",
+                "Tomoni",
+                "Nadongou"
+              ]
+            },
+            {
+              "name": "Bagou",
+              "isChefLieu": false,
+              "localities": [
+                "Bagou-centre",
+                "Gare",
+                "Kpark",
+                "Nalbagou",
+                "Gbingbamone",
+                "Bogle Mongue"
+              ]
+            },
+            {
+              "name": "Lokpano",
+              "isChefLieu": false,
+              "localities": [
+                "Lokpano",
+                "Yemborbagou",
+                "Dotik",
+                "Brouk",
+                "Koukomoni",
+                "Kpinkpaworouk",
+                "Nagniar",
+                "Tayene",
+                "Pog",
+                "Kpedjok",
+                "Lokperouk",
+                "Naouk",
+                "Dagou",
+                "Kpamoik",
+                "Tamon-djapak"
+              ]
+            },
+            {
+              "name": "Mamproug",
+              "isChefLieu": false,
+              "localities": [
+                "Nakdong",
+                "Mamproug",
+                "Tolong",
+                "Salongue",
+                "Tangbamong",
+                "Pkumbuog",
+                "Tambimong",
+                "Djapak mamproussi",
+                "Bore",
+                "Djapak"
+              ]
+            },
+            {
+              "name": "Nano",
+              "isChefLieu": true,
+              "localities": [
+                "Nano",
+                "Kona",
+                "Bopak",
+                "Djamoni",
+                "Kpamboulk",
+                "Kounkogou",
+                "Nassiégou",
+                "Tomangue",
+                "Doré",
+                "Tolone",
+                "Kpiérik",
+                "Nagou",
+                "Mouak",
+                "Gnoate",
+                "Talkipak"
+              ]
+            },
+            {
+              "name": "Sissiak",
+              "isChefLieu": false,
+              "localities": [
+                "Sissiak-centre",
+                "Monne",
+                "Morbague",
+                "Nadagou",
+                "Poukperik",
+                "Tomone",
+                "Nada-Dore"
+              ]
+            },
+            {
+              "name": "Tampialime",
+              "isChefLieu": false,
+              "localities": [
+                "Tampialime-centre",
+                "Wark",
+                "Nalongou",
+                "Djabdawour",
+                "Nabaogue",
+                "Dadjoare",
+                "Soak Kpinkparpak",
+                "Kpinkparbagou (Badouak)",
+                "Tomone",
+                "Myr",
+                "Koulmatik-myr",
+                "Bakpang",
+                "Bakpang-souka",
+                "Sibiogou",
+                "Nakpabak",
+                "Piabribagou",
+                "Djabkoane"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Oti 1",
+          "chefLieuCanton": "Mango",
+          "cantons": [
+            {
+              "name": "Fare",
+              "isChefLieu": false,
+              "localities": [
+                "Fare",
+                "Fare-centre",
+                "Natchare",
+                "Mayefoukoun",
+                "Taderi"
+              ]
+            },
+            {
+              "name": "Mango",
+              "isChefLieu": true,
+              "localities": [
+                "Djabou",
+                "Sangbana",
+                "Fomboro",
+                "Zongo",
+                "Petit Zongo",
+                "Nakorkou",
+                "Djalondi",
+                "Nagbati",
+                "Payoukou Gnangbandi",
+                "Magna",
+                "Bonzoukou",
+                "Boulori",
+                "Padori",
+                "Sadori tieba",
+                "Sadori-nagbakou",
+                "Tchanfieri",
+                "Tchanwiekou",
+                "Nakpiekou",
+                "Kokoumbou",
+                "Mantche",
+                "Koumongou-kan",
+                "Tchiri",
+                "Tiekou",
+                "Djagori",
+                "Tchatchaboubou"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Oti 2",
+          "chefLieuCanton": "Barkoissi",
+          "cantons": [
+            {
+              "name": "Loko",
+              "isChefLieu": false,
+              "localities": [
+                "Loko",
+                "Kounkogou",
+                "Nadjib",
+                "Kpebonga",
+                "Kerekete I",
+                "Kerekete II",
+                "Tambigue",
+                "Pieboka",
+                "Pieboka-sambona",
+                "Yoak",
+                "Bandja-tomongue",
+                "Tambinamone",
+                "Nagouni",
+                "Nassongou",
+                "Balitigou",
+                "Bouboumiagou"
+              ]
+            },
+            {
+              "name": "Barkoissi",
+              "isChefLieu": true,
+              "localities": [
+                "Barkoissi",
+                "Boassé",
+                "Bougou",
+                "Boulogou",
+                "Dankour",
+                "Tomonlogou",
+                "Kampoat",
+                "Kolk I",
+                "Poukpièloko",
+                "Koubengou",
+                "Nassiégou I",
+                "Nassiégou II",
+                "Nabab I",
+                "Nabab II",
+                "Kpensammob",
+                "Kolk II",
+                "Koundouloung",
+                "Kpembone",
+                "Kpedjak"
+              ]
+            },
+            {
+              "name": "Nagbeni",
+              "isChefLieu": false,
+              "localities": [
+                "Nagbeni-centre",
+                "Kpebonga",
+                "Kankangou",
+                "Nakperkangue",
+                "Biaga",
+                "Tchamignoti",
+                "Djibolé",
+                "Wamone",
+                "Tangbane",
+                "Kpagnoh",
+                "Tamonga",
+                "Namoubaga I",
+                "Namoubaga II",
+                "Kpembone",
+                "Dobogue",
+                "Bielik",
+                "Gnimbountigou",
+                "Tcharbongou"
+              ]
+            },
+            {
+              "name": "Galangashie",
+              "isChefLieu": false,
+              "localities": [
+                "Bigou",
+                "Poloti",
+                "Galangashie",
+                "Tamongue",
+                "Karekete III",
+                "Nagouni",
+                "Tambinamonne",
+                "Namboessou",
+                "Kadjitieri I",
+                "Kadjitieri II",
+                "Kpandjini",
+                "Kouwakou",
+                "Akpossou"
+              ]
+            },
+            {
+              "name": "Tchanaga",
+              "isChefLieu": false,
+              "localities": [
+                "Tchanaga Nawakassou",
+                "Payoka",
+                "Boudori",
+                "Miessou",
+                "Poporokou",
+                "Yinyingou",
+                "Gbemba haut I",
+                "Gbemba bas II",
+                "Natoungoroka",
+                "Tangbandi"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Oti-Sud 1",
+          "chefLieuCanton": "Gando",
+          "cantons": [
+            {
+              "name": "Gando",
+              "isChefLieu": true,
+              "localities": [
+                "Namoni",
+                "Djankpani",
+                "Dje-djabou",
+                "Djounle tchamonga",
+                "Kounadagou",
+                "Lanlale",
+                "Nadjokargou",
+                "Nakpati",
+                "Nassika N’gambi",
+                "Sakou",
+                "Takpapieni",
+                "Tchakpale",
+                "Wogou",
+                "Yacle",
+                "Dje-Bouri"
+              ]
+            },
+            {
+              "name": "Mogou",
+              "isChefLieu": false,
+              "localities": [
+                "Mogou-centre",
+                "Bakanou",
+                "Bontroga",
+                "Danwoga",
+                "Djanhale",
+                "Djahani",
+                "Fiegou",
+                "Gbeti",
+                "Kpentchani",
+                "Kpaong",
+                "Kohanga",
+                "Koldaga",
+                "Kougnieri",
+                "Koussigou",
+                "Maba",
+                "Nadaga",
+                "Nagbekti",
+                "Nakitone",
+                "Nakpadjoka",
+                "Namomale",
+                "Nantiaga",
+                "Nayoh",
+                "Tampecti",
+                "Tontondi"
+              ]
+            },
+            {
+              "name": "Sagbiebou",
+              "isChefLieu": false,
+              "localities": [
+                "Baoule",
+                "Boni",
+                "Bonani",
+                "Dileka",
+                "kpayoh",
+                "Sagbiebou"
+              ]
+            },
+            {
+              "name": "Tchamonga",
+              "isChefLieu": false,
+              "localities": [
+                "Tchamonga",
+                "Dakpali",
+                "Karoukou",
+                "Kpokou",
+                "Koroukou",
+                "Koulagnieri",
+                "Nadengou",
+                "Natemborga",
+                "Todjakou",
+                "Topiega"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Oti-Sud 2",
+          "chefLieuCanton": "Takpamba",
+          "cantons": [
+            {
+              "name": "Nali",
+              "isChefLieu": false,
+              "localities": [
+                "Nali",
+                "Kpakpabou",
+                "Naboutibou",
+                "Kaboufiessou",
+                "Nagbangou",
+                "Tchaba",
+                "Kpare",
+                "Nassoukou",
+                "Wongbadi",
+                "Nagangou",
+                "Nomba",
+                "Touleba",
+                "Nalokou",
+                "Tababou",
+                "Naloba",
+                "Wonkoba"
+              ]
+            },
+            {
+              "name": "Koumongou",
+              "isChefLieu": false,
+              "localities": [
+                "Koumongou",
+                "Nandiki",
+                "Djoundjoungoussou",
+                "Nalogbandi",
+                "Kpatiboli",
+                "Natcho",
+                "Gnangbandi",
+                "Djawaka",
+                "Tokou",
+                "Naba"
+              ]
+            },
+            {
+              "name": "Takpamba",
+              "isChefLieu": true,
+              "localities": [
+                "Takpamba",
+                "Nkpe I",
+                "Nkpe II",
+                "N’foutche",
+                "Manta",
+                "Nambossi",
+                "Djadodo",
+                "Lenido",
+                "Djandjatie-koumongou",
+                "Legbando",
+                "Djandjatie",
+                "Namoukou",
+                "Borte (wante)",
+                "Karbongou",
+                "Nangolgou",
+                "Tchantchassou",
+                "Trebongou",
+                "Kereketenou"
+              ]
+            },
+            {
+              "name": "Koundjouare",
+              "isChefLieu": false,
+              "localities": [
+                "Bambore",
+                "Blamonga",
+                "Djbdjoare",
+                "Djankougli",
+                "Nyanle",
+                "Koundjoare-village",
+                "Kpenkankandi",
+                "Sankortchagou",
+                "Tambate",
+                "Tambima",
+                "Sanloaga"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Kara",
+      "communes": [
+        {
+          "name": "Assoli 1",
+          "chefLieuCanton": "Bafilo",
+          "cantons": [
+            {
+              "name": "Bafilo",
+              "isChefLieu": true,
+              "localities": [
+                "Abokoudè",
+                "Adjawanda",
+                "Agoudadè",
+                "Alamatrou",
+                "Azodide",
+                "Didaoureda",
+                "Gbangbandde",
+                "Kagnigande",
+                "Kedjessiado Kiyakoudjo",
+                "Kobidjida",
+                "Kodjoda",
+                "Koulowoudè",
+                "Koromotomouga",
+                "Kpalada",
+                "Kparatao",
+                "Kpaya",
+                "N’Kassaïdè",
+                "Zongo",
+                "Ouro Banadè",
+                "Ouro Saoudè",
+                "Seledè Sodjidè",
+                "Wawandè",
+                "Ourobagandè",
+                "Bola",
+                "Tchièdè",
+                "Djindè"
+              ]
+            },
+            {
+              "name": "Boulade",
+              "isChefLieu": false,
+              "localities": [
+                "Ouro-Afa-N’Da",
+                "Bouladè-Ouro-Afa-N’Da",
+                "Boulade-Kabyè",
+                "Bouladè-Yaka",
+                "Bouladè-Lamba",
+                "Kalampaï",
+                "Kpangbassi-Bouyo",
+                "Atchoro",
+                "Lawi",
+                "Kayali",
+                "Afidi",
+                "Agnakpao"
+              ]
+            },
+            {
+              "name": "Dako (Daoude)",
+              "isChefLieu": false,
+              "localities": [
+                "Kpalada",
+                "Soréda",
+                "Gnata",
+                "Kadjando",
+                "Kadjimarada",
+                "Tchavalim",
+                "Tchènoudè",
+                "Kawa",
+                "Koudjoudoulou",
+                "Yara-Yara"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Assoli 2",
+          "chefLieuCanton": "Aledjo",
+          "cantons": [
+            {
+              "name": "Aledjo",
+              "isChefLieu": true,
+              "localities": [
+                "Alédjo-Kadara",
+                "Alédjo-Bas",
+                "Agarède",
+                "Dikorodè",
+                "Efolo",
+                "Kadjaloua",
+                "Kpewa",
+                "Kolina",
+                "Tagbadè"
+              ]
+            },
+            {
+              "name": "Koumonde",
+              "isChefLieu": false,
+              "localities": [
+                "Katchaladè",
+                "Sore",
+                "Bouzire",
+                "Bouorou",
+                "Kiderou"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Assoli 3",
+          "chefLieuCanton": "Soudou",
+          "cantons": [
+            {
+              "name": "Soudou",
+              "isChefLieu": true,
+              "localities": [
+                "Soudou",
+                "Tchalimdè",
+                "Gandè",
+                "Kolo",
+                "Agbandaoudè",
+                "Gbao",
+                "Soudou Peulh",
+                "Tchédjélawou",
+                "Gniguélia"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Bassar 1",
+          "chefLieuCanton": "Bassar",
+          "cantons": [
+            {
+              "name": "Bassar",
+              "isChefLieu": true,
+              "localities": [
+                "Banida",
+                "Biakpabe",
+                "Biakpabe Lomnava",
+                "Bikoulibe",
+                "Bikoudjibe Yovokome",
+                "Zongo",
+                "Bikotibe",
+                "Bikpassibe",
+                "Binaparba",
+                "Binanwalibe",
+                "Dikpandine",
+                "Dijmbine",
+                "Kibédipou",
+                "Kodjodoumpou",
+                "Kpadjadoumpou",
+                "Kpinkissi",
+                "Langonde",
+                "Moande",
+                "Nangbane",
+                "Okore",
+                "Laanbodjida",
+                "Wadandé",
+                "Bikoutchabe",
+                "Akeyita",
+                "Bougabou Boulare",
+                "Boutangbatou",
+                "Inaba",
+                "Kalanga",
+                "Boungba Kassou",
+                "Kikpeou",
+                "Kona",
+                "Wamane",
+                "Kpalou",
+                "Legue Legue",
+                "Malfakassa",
+                "N’Kpassimbian",
+                "N’Nababoum Natchindi",
+                "Tchatchaminad",
+                "Tchotoukou",
+                "Walele",
+                "Kozo Nangbane"
+              ]
+            },
+            {
+              "name": "Baghan",
+              "isChefLieu": false,
+              "localities": [
+                "Baghan",
+                "Mô",
+                "Yekedji",
+                "Tchapossi"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Bassar 2",
+          "chefLieuCanton": "Bandjeli",
+          "cantons": [
+            {
+              "name": "Bandjeli",
+              "isChefLieu": true,
+              "localities": [
+                "Bandjéli",
+                "Bikabombé",
+                "Bitankpambé",
+                "Biyakpabé",
+                "Diwatchouk",
+                "Katcha-Konkomba",
+                "Katcha-Losso",
+                "Tabalé",
+                "Natchmba",
+                "Mélé-Mélé"
+              ]
+            },
+            {
+              "name": "Dimori",
+              "isChefLieu": false,
+              "localities": [
+                "Bkpadjabe",
+                "Tchebou",
+                "Kankpale",
+                "Kankpale-Konkomba",
+                "Kountoun",
+                "Linatagbanle",
+                "Taman",
+                "Dimori"
+              ]
+            },
+            {
+              "name": "Bitchabe",
+              "isChefLieu": false,
+              "localities": [
+                "Bidjomambé",
+                "Bikpadjabé",
+                "Binadjoubé",
+                "Bissokpabé",
+                "Bitchabé",
+                "Bitchobébe",
+                "Katcha-Losso",
+                "Katcha-Konkomba",
+                "Ighale"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Bassar 3",
+          "chefLieuCanton": "Kabou",
+          "cantons": [
+            {
+              "name": "Kabou",
+              "isChefLieu": true,
+              "localities": [
+                "Délabre",
+                "Dabouti",
+                "Tèmèmè",
+                "Dikountoundi",
+                "Kabou",
+                "Kidjokpokpon",
+                "Madjatom",
+                "Nouhoulme",
+                "Sampa",
+                "Sara",
+                "Dikpakkpare"
+              ]
+            },
+            {
+              "name": "Manga",
+              "isChefLieu": false,
+              "localities": [
+                "Tampido",
+                "Kikpan",
+                "Nighoudo",
+                "Manga"
+              ]
+            },
+            {
+              "name": "Sanda-Afowou",
+              "isChefLieu": false,
+              "localities": [
+                "Bhouda-Kawa",
+                "Kaloude",
+                "Kawa",
+                "Sanda-Afohou",
+                "Tchitchao-Kawa",
+                "Afohou-Kpakpao Kagnigada",
+                "Afohou-Kpiki",
+                "Mao-Méyatchi",
+                "Kayamde",
+                "Kaloude-Peulh",
+                "Wakade-Peulh",
+                "Lélèda",
+                "Afohou-Gafo"
+              ]
+            },
+            {
+              "name": "Sanda-Kangbanda",
+              "isChefLieu": false,
+              "localities": [
+                "Kagbanda",
+                "Tchaboua",
+                "Thè",
+                "Sohaly",
+                "Koudouta",
+                "Kamboua",
+                "Bitankpar",
+                "Koudoum"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Binah 1",
+          "chefLieuCanton": "Pagouda",
+          "cantons": [
+            {
+              "name": "Pagouda",
+              "isChefLieu": true,
+              "localities": [
+                "Pagouda",
+                "Alambourou",
+                "Kagnigada",
+                "Kawa",
+                "Kagnissi"
+              ]
+            },
+            {
+              "name": "Pessare",
+              "isChefLieu": false,
+              "localities": [
+                "Konfess",
+                "Pessaré-Pouh",
+                "Sondé",
+                "Tchadé",
+                "Agbarada"
+              ]
+            },
+            {
+              "name": "Pitikita",
+              "isChefLieu": false,
+              "localities": [
+                "Somdé",
+                "Hilimdè",
+                "Tonah",
+                "Samtè",
+                "Tankpalou",
+                "Adjatè",
+                "Wazelao",
+                "Tchabrou",
+                "Karaah",
+                "Yoking"
+              ]
+            },
+            {
+              "name": "Solla",
+              "isChefLieu": false,
+              "localities": [
+                "Kouyala",
+                "Dehore",
+                "Koudjia",
+                "Kouwambom",
+                "Kouyolo",
+                "Kouyoria",
+                "Koutchindjire"
+              ]
+            },
+            {
+              "name": "Boufale",
+              "isChefLieu": false,
+              "localities": [
+                "Baré",
+                "Tchimandè",
+                "Kiyako",
+                "Lama-Tessi I",
+                "Kpalgou",
+                "Kadjika",
+                "Tawa",
+                "Lama-Tessi II"
+              ]
+            },
+            {
+              "name": "Lama-Dessi",
+              "isChefLieu": false,
+              "localities": [
+                "Farende",
+                "Tchikawa",
+                "Koukoude (Kuwde)"
+              ]
+            },
+            {
+              "name": "Assere",
+              "isChefLieu": false,
+              "localities": [
+                "Télandè",
+                "Hèka",
+                "Swang",
+                "Pouh",
+                "Plateaux",
+                "Pouwari",
+                "Koloum"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Binah 2",
+          "chefLieuCanton": "Ketao",
+          "cantons": [
+            {
+              "name": "Ketao",
+              "isChefLieu": true,
+              "localities": [
+                "Kétao",
+                "Teroda",
+                "Kadjanga",
+                "Assima"
+              ]
+            },
+            {
+              "name": "Kemerida",
+              "isChefLieu": false,
+              "localities": [
+                "Piyadè",
+                "Atchaou",
+                "Hilou",
+                "Kémérida"
+              ]
+            },
+            {
+              "name": "Sirka",
+              "isChefLieu": false,
+              "localities": [
+                "Amonde",
+                "Sangayinlao",
+                "Lorou Mbode",
+                "Ndjei",
+                "Kéakou"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Kante 1",
+          "chefLieuCanton": "Kante",
+          "cantons": [
+            {
+              "name": "Kante",
+              "isChefLieu": true,
+              "localities": [
+                "Anima",
+                "Atétou",
+                "Awonda",
+                "Déoute",
+                "Gnantè",
+                "Womalou",
+                "Goulbi",
+                "Kantè Kantè-Tar",
+                "Tchastè-Maison",
+                "Tchitchira-Maison",
+                "Téritè-Maison"
+              ]
+            },
+            {
+              "name": "Akponte",
+              "isChefLieu": false,
+              "localities": [
+                "Kokou-Temberma",
+                "Amaka",
+                "Santougou",
+                "Andesse",
+                "Kpassouwouro",
+                "Atikpeta",
+                "Tchankpasse",
+                "Natiponi Kawounga",
+                "Kounanoungou",
+                "Koupagou",
+                "Koumatchangou"
+              ]
+            },
+            {
+              "name": "Pesside",
+              "isChefLieu": false,
+              "localities": [
+                "Adjaïté",
+                "Ouloulita",
+                "Namouté",
+                "Pessidé",
+                "Soutè",
+                "Kokotè",
+                "Naboulgou"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Kante 2",
+          "chefLieuCanton": "Atalote",
+          "cantons": [
+            {
+              "name": "Atalote",
+              "isChefLieu": true,
+              "localities": [
+                "Houlourè",
+                "Atalotè",
+                "Komtè",
+                "Wartè",
+                "Nioucira",
+                "Outiritè",
+                "Adélo",
+                "Wartè-ferme",
+                "Anima-ferme",
+                "Teritè-ferme",
+                "Tchastè-ferme"
+              ]
+            },
+            {
+              "name": "Helota",
+              "isChefLieu": false,
+              "localities": [
+                "Hélota",
+                "Mboratchika",
+                "Nandoundja",
+                "Koblé",
+                "Kounassiou",
+                "Manta",
+                "Napo",
+                "Kpaskpaî"
+              ]
+            },
+            {
+              "name": "Ossacre",
+              "isChefLieu": false,
+              "localities": [
+                "Ossacre",
+                "Kpelinga",
+                "Hougouyote",
+                "Finkata",
+                "Wolate",
+                "Namiè",
+                "Pangouda",
+                "Nande",
+                "Kounkougbe"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Kante 3",
+          "chefLieuCanton": "Nadoba",
+          "cantons": [
+            {
+              "name": "Koutougou",
+              "isChefLieu": false,
+              "localities": [
+                "Koutougou",
+                "Koutchatigou",
+                "Tapounté",
+                "Tapounté-Tchitchira Tapounté-Sola",
+                "Koutantagou",
+                "Koutamagou",
+                "Koutapa",
+                "Kouyakoungou",
+                "Koutougou-Sola"
+              ]
+            },
+            {
+              "name": "Nadoba",
+              "isChefLieu": true,
+              "localities": [
+                "Dapien",
+                "Koukotougou",
+                "Koffi-Ferme",
+                "Koubiéti",
+                "Koulangou",
+                "Koukotchignigou",
+                "Kounatipogou",
+                "Tchitchira-Ferme II",
+                "Matéma",
+                "Nadoba",
+                "Oubiétiba",
+                "Pimini",
+                "Koukontchigou",
+                "Nantagou",
+                "Koukotchiangou",
+                "Koussakpangou"
+              ]
+            },
+            {
+              "name": "Warengo",
+              "isChefLieu": false,
+              "localities": [
+                "Wartéma",
+                "Warengoo",
+                "Koufitougou",
+                "Koutandiegou",
+                "Koutagou",
+                "Koupatiegou",
+                "Koumagou",
+                "Liténi",
+                "Koutado",
+                "Kouniti",
+                "Bassamb",
+                "Dissani",
+                "Tchitchira-ferme",
+                "Koutessogou",
+                "Kouwouagou",
+                "Koumontchigou"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Kozah 1",
+          "chefLieuCanton": "Kara",
+          "cantons": [
+            {
+              "name": "Lama",
+              "isChefLieu": false,
+              "localities": [
+                "Fehing",
+                "Sahoudè",
+                "Kolidé Kpédah",
+                "Lama-bouh",
+                "Poudè",
+                "Poulou",
+                "Gnangbadè"
+              ]
+            },
+            {
+              "name": "Soumdina",
+              "isChefLieu": false,
+              "localities": [
+                "Agnadè",
+                "wedè",
+                "Tchéou",
+                "Karè",
+                "Kassi",
+                "Katakpa",
+                "Kougbelekou",
+                "Pidah",
+                "Powaï",
+                "Setidè",
+                "Sodoa",
+                "Tcheou",
+                "Kaadè"
+              ]
+            },
+            {
+              "name": "Landa",
+              "isChefLieu": false,
+              "localities": [
+                "Kadja",
+                "Panalo",
+                "Landa",
+                "Dewa",
+                "Houloun",
+                "Kassi"
+              ]
+            },
+            {
+              "name": "Lassa",
+              "isChefLieu": false,
+              "localities": [
+                "Agbandandè",
+                "Ahodo",
+                "Alloum",
+                "Doundè",
+                "Tchoou",
+                "Houdè",
+                "Kandalao",
+                "Lao-Haut",
+                "Lao-Bas",
+                "Lèou",
+                "Nandadè",
+                "Samala-Bas",
+                "Samala-Haut",
+                "Samièdè",
+                "Tchola",
+                "Elimdè"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Kozah 2",
+          "chefLieuCanton": "Pya",
+          "cantons": [
+            {
+              "name": "Pya",
+              "isChefLieu": true,
+              "localities": [
+                "Akeï",
+                "Awidina",
+                "Kadjika",
+                "Kioudè",
+                "Koda",
+                "Laou",
+                "Pittah",
+                "Tchamdè"
+              ]
+            },
+            {
+              "name": "Sara-Kawa",
+              "isChefLieu": false,
+              "localities": [
+                "Sara",
+                "Kpessidè",
+                "Kawa"
+              ]
+            },
+            {
+              "name": "Tchare",
+              "isChefLieu": false,
+              "localities": [
+                "Tcharè",
+                "Wiyamdè"
+              ]
+            },
+            {
+              "name": "Tchitchao",
+              "isChefLieu": false,
+              "localities": [
+                "Bou",
+                "Fatou",
+                "Hazé",
+                "Kigbeleng",
+                "Lohou",
+                "Tchitchao Peulh"
+              ]
+            },
+            {
+              "name": "Yade",
+              "isChefLieu": false,
+              "localities": [
+                "Agbandè",
+                "Pou",
+                "Lowa"
+              ]
+            },
+            {
+              "name": "Bohou",
+              "isChefLieu": false,
+              "localities": [
+                "Kolidè",
+                "Waldè",
+                "Pyadè",
+                "Tchamdè",
+                "Tchouyou",
+                "Pouh"
+              ]
+            },
+            {
+              "name": "Koumea",
+              "isChefLieu": false,
+              "localities": [
+                "Fèouda",
+                "Houdé",
+                "Karè",
+                "Kpatayou",
+                "Laouda",
+                "Lowou",
+                "Tchoïda",
+                "Namdina",
+                "Piyo",
+                "Sèdina",
+                "Sondè",
+                "Mandela"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Kozah 3",
+          "chefLieuCanton": "Awandjelo",
+          "cantons": [
+            {
+              "name": "Awandjelo",
+              "isChefLieu": true,
+              "localities": [
+                "Agbalossi",
+                "Awandjelo",
+                "Peulh",
+                "Welou",
+                "Siouda",
+                "Soumbou",
+                "Tchevenda",
+                "Kpankpanzibiyo"
+              ]
+            },
+            {
+              "name": "Kpinzinde",
+              "isChefLieu": false,
+              "localities": [
+                "Kpinzindè",
+                "Akpang",
+                "Kpindi",
+                "Adodè"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Kozah 4",
+          "chefLieuCanton": "Atchangbade",
+          "cantons": [
+            {
+              "name": "Atchangbade",
+              "isChefLieu": true,
+              "localities": [
+                "Atchangbadè",
+                "Bèbèda",
+                "Bounoh",
+                "Koudjoukada",
+                "Tchitchao-Waya"
+              ]
+            },
+            {
+              "name": "Djamde",
+              "isChefLieu": false,
+              "localities": [
+                "Bouda",
+                "Bounoda",
+                "Kawa",
+                "Yaka Waya",
+                "Pyayo Moladè",
+                "Kpandè-Koli"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Doufelgou 1",
+          "chefLieuCanton": "Niamtougou",
+          "cantons": [
+            {
+              "name": "Niamtougou",
+              "isChefLieu": true,
+              "localities": [
+                "Niamtougou",
+                "Founougou",
+                "Samogou",
+                "Bontiga",
+                "Daoura",
+                "Douga Eni",
+                "Zongo",
+                "Ragouka",
+                "Kpadiga",
+                "Norguèwa",
+                "Logou",
+                "Biligou Kontanga",
+                "Sakpa-Saragou",
+                "Kamsa-Ragou"
+              ]
+            },
+            {
+              "name": "Pouda",
+              "isChefLieu": false,
+              "localities": [
+                "Bogaware",
+                "Boulola",
+                "Kawa-haut",
+                "Broukou"
+              ]
+            },
+            {
+              "name": "Siou",
+              "isChefLieu": false,
+              "localities": [
+                "Birgou",
+                "Kpamnone",
+                "Hagou",
+                "Kpadebe",
+                "Konfaga",
+                "Koukou",
+                "Kpalowa",
+                "Wia",
+                "Kamante",
+                "Badidigou",
+                "Borga",
+                "Dogakawa",
+                "Kounfirgou",
+                "Djorergou"
+              ]
+            },
+            {
+              "name": "Baga",
+              "isChefLieu": false,
+              "localities": [
+                "Samaragou",
+                "Kiriga",
+                "Maragou",
+                "Samaragou Kpolgan",
+                "Hounahou",
+                "Koulinté",
+                "Koudougoua"
+              ]
+            },
+            {
+              "name": "Massedena",
+              "isChefLieu": false,
+              "localities": [
+                "Kore",
+                "Tchitchira",
+                "Koumde"
+              ]
+            },
+            {
+              "name": "Agbande-Yaka",
+              "isChefLieu": false,
+              "localities": [
+                "Yaka",
+                "Agbande"
+              ]
+            },
+            {
+              "name": "Tenega",
+              "isChefLieu": false,
+              "localities": [
+                "Bale",
+                "Natoun",
+                "Djeregou",
+                "Djofaga",
+                "Bidigou"
+              ]
+            },
+            {
+              "name": "Koka",
+              "isChefLieu": false,
+              "localities": [
+                "Doudourou",
+                "Founougou",
+                "Gaga Kantamboli",
+                "Kpana",
+                "Sama Fegou-Ken",
+                "Tanfelakeni"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Doufelgou 2",
+          "chefLieuCanton": "Defale",
+          "cantons": [
+            {
+              "name": "Alloum",
+              "isChefLieu": false,
+              "localities": [
+                "Alloum",
+                "Missiouda",
+                "Takpadè",
+                "Kpassidè",
+                "Broukou",
+                "Anima"
+              ]
+            },
+            {
+              "name": "Defale",
+              "isChefLieu": true,
+              "localities": [
+                "Amondé",
+                "Animadé",
+                "Wolade",
+                "Lao",
+                "Tamdé"
+              ]
+            },
+            {
+              "name": "Kadjalla",
+              "isChefLieu": false,
+              "localities": [
+                "Kadjalla",
+                "Outi",
+                "Tchore",
+                "Agounde",
+                "Koutakou",
+                "Agbassa"
+              ]
+            },
+            {
+              "name": "Kpaha",
+              "isChefLieu": false,
+              "localities": [
+                "Kpaha",
+                "Amaidè",
+                "Houndè",
+                "Tchitchidè",
+                "Andjidè"
+              ]
+            },
+            {
+              "name": "Leon",
+              "isChefLieu": false,
+              "localities": [
+                "LEON",
+                "LEON-AGBANDE",
+                "LEON-ANIMA",
+                "LEON-YAKA",
+                "BIDJANDE"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Dankpen 1",
+          "chefLieuCanton": "Guerin-Kouka",
+          "cantons": [
+            {
+              "name": "Guerin-Kouka",
+              "isChefLieu": true,
+              "localities": [
+                "Gmassapoune",
+                "Gnantoul",
+                "Guérin-Kouka",
+                "Kabongmabe",
+                "Kikpassassine",
+                "Kinakpatéou",
+                "Koudjoudjou",
+                "Koukoumboune",
+                "Koilamon",
+                "Koumère",
+                "Kouni",
+                "Tchirkpambou",
+                "Nagbikoré",
+                "Bilerdo",
+                "Namab",
+                "Namandjol",
+                "Nargbal",
+                "Wagamè",
+                "Tagniamboul",
+                "Kissamonsine"
+              ]
+            },
+            {
+              "name": "Naompoch",
+              "isChefLieu": false,
+              "localities": [
+                "Deman",
+                "Djotawoul",
+                "Gbangbalgo",
+                "Toguel",
+                "Nampoch",
+                "Napimbou",
+                "Kpétalibou"
+              ]
+            },
+            {
+              "name": "Katchamba",
+              "isChefLieu": false,
+              "localities": [
+                "Katchamba-centre",
+                "Ibondjo",
+                "Itotchan",
+                "Gbangbalé",
+                "Namwakou",
+                "Tchrekpeni",
+                "Sékou",
+                "Koulfièkou",
+                "Kadokou",
+                "Kpankpandi",
+                "Djabokou"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Dankpen 2",
+          "chefLieuCanton": "Namon",
+          "cantons": [
+            {
+              "name": "Namon",
+              "isChefLieu": true,
+              "localities": [
+                "Atchoré I",
+                "Atchoré II",
+                "Libou l",
+                "Lang",
+                "Namon-centre",
+                "Nawal",
+                "Koutchétchek"
+              ]
+            },
+            {
+              "name": "Natchitikpi",
+              "isChefLieu": false,
+              "localities": [
+                "Kinasiou",
+                "Kitoman",
+                "Natchitikpi"
+              ]
+            },
+            {
+              "name": "Natchibore",
+              "isChefLieu": false,
+              "localities": [
+                "Natchibol",
+                "Targbal",
+                "Kadjol",
+                "Koutégou",
+                "Koutchéou",
+                "Atontébou"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Dankpen 3",
+          "chefLieuCanton": "Bapure",
+          "cantons": [
+            {
+              "name": "Bapure",
+              "isChefLieu": true,
+              "localities": [
+                "Bapuré-centre",
+                "Bikpabombe",
+                "Bitchakpabe",
+                "Borbogou",
+                "Bouwadjal",
+                "Iboboui",
+                "Poutamele",
+                "Kpatchile",
+                "Koudjokponkpon",
+                "N’Sado",
+                "N’Sandjabou",
+                "Namol",
+                "Nanani",
+                "Pimpindjol",
+                "Koubouabou"
+              ]
+            },
+            {
+              "name": "Kidjaboun",
+              "isChefLieu": false,
+              "localities": [
+                "Bombare",
+                "Djabignon",
+                "Djakpagnon",
+                "Igbetab",
+                "Ikpassole Toni",
+                "Kissarun",
+                "Kpaprol",
+                "Kpetable",
+                "Nabibe",
+                "Naboure",
+                "Ghamguel",
+                "Nassibik",
+                "Natchikpil",
+                "Satchale",
+                "Tapoune",
+                "Tchangbir",
+                "Teman",
+                "Tipil",
+                "Kidjaboun"
+              ]
+            },
+            {
+              "name": "Nandouta",
+              "isChefLieu": false,
+              "localities": [
+                "Bikpandji",
+                "Dodone",
+                "Iboubou II",
+                "Kloukpon",
+                "Tchadou",
+                "Kpabol",
+                "Kpadalto",
+                "Nandouta",
+                "Possao",
+                "Koukpone"
+              ]
+            },
+            {
+              "name": "Naware",
+              "isChefLieu": false,
+              "localities": [
+                "Nawar",
+                "Kissatine",
+                "Udjoblibo",
+                "Bondido",
+                "Nagniboule",
+                "N’Koukoumane",
+                "Koffido",
+                "Nayile Nagnene",
+                "Ngbidjabo",
+                "Wadjado",
+                "Boudjale",
+                "Djampil",
+                "Kignokare",
+                "Binadjoube",
+                "N’Wakpamboune",
+                "Kpanle",
+                "Nampoa",
+                "Sambotibe"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Centrale",
+      "communes": [
+        {
+          "name": "Tchaoudjo 1",
+          "chefLieuCanton": "Sokode",
+          "cantons": [
+            {
+              "name": "Sokode",
+              "isChefLieu": true,
+              "localities": [
+                "Kossobio",
+                "Kpalo-Kpalo",
+                "Akamade",
+                "Barriere",
+                "Tchawanda",
+                "Didaure",
+                "Nada",
+                "Koulounde",
+                "Salimde",
+                "Bariki",
+                "Komah",
+                "Bowounda-Kamonda",
+                "Kedjikandjo",
+                "Kwawou-oro",
+                "Kedia",
+                "bama-Bodolo",
+                "Kpangalam",
+                "Tchalanidè",
+                "kpario",
+                "Sagbadai",
+                "bouzalo",
+                "Tabalo I",
+                "Tabalo II",
+                "Kouvong",
+                "Tchalo-centre",
+                "Adjorogo",
+                "Bavilè",
+                "Kounkounze",
+                "Agbassaoude",
+                "Kpalafoulassi",
+                "Nabidé",
+                "Kadambara",
+                "Birini et Dibouidé"
+              ]
+            },
+            {
+              "name": "Kparatao",
+              "isChefLieu": false,
+              "localities": [
+                "Kparatao-centre",
+                "Sabaringade",
+                "Affadadè-Nima",
+                "Koloware",
+                "Nigbaoude I",
+                "Nigbaoude II",
+                "Sada",
+                "Kabre-Fatima",
+                "Yelivo"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Tchaoudjo 2",
+          "chefLieuCanton": "Lama-Tessi",
+          "cantons": [
+            {
+              "name": "Lama-Tessi",
+              "isChefLieu": true,
+              "localities": [
+                "Lama-Tessi centre",
+                "Yara-Yara",
+                "Yara-Kabye",
+                "Aou-Losso",
+                "Yao Cope",
+                "Kassena",
+                "Kampala",
+                "Abatchang",
+                "Solaou",
+                "Datcha",
+                "Koboyoh",
+                "Aou-Matchatom"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Tchaoudjo 3",
+          "chefLieuCanton": "Aleheride",
+          "cantons": [
+            {
+              "name": "Aleheride",
+              "isChefLieu": true,
+              "localities": [
+                "Alheride-centre",
+                "Torogade",
+                "Dousside",
+                "Amaide",
+                "Amaoude",
+                "Kinizao"
+              ]
+            },
+            {
+              "name": "Kolina",
+              "isChefLieu": false,
+              "localities": [
+                "Kolina",
+                "Koumomiade",
+                "Azawade"
+              ]
+            },
+            {
+              "name": "Kemeni",
+              "isChefLieu": false,
+              "localities": [
+                "Kemeni",
+                "Fizode",
+                "Kozo’an"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Tchaoudjo 4",
+          "chefLieuCanton": "Agoulou",
+          "cantons": [
+            {
+              "name": "Agoulou",
+              "isChefLieu": true,
+              "localities": [
+                "Agoulou-centre",
+                "Kpaza",
+                "Agoudo",
+                "Agbandaoude",
+                "Toboni",
+                "Tchimberi"
+              ]
+            },
+            {
+              "name": "Wassarabo",
+              "isChefLieu": false,
+              "localities": [
+                "Wassarabo",
+                "Aguidagbade"
+              ]
+            },
+            {
+              "name": "Kpassaouade",
+              "isChefLieu": false,
+              "localities": [
+                "Kpassouade-Centre",
+                "Malou-Ourode",
+                "Laworo",
+                "Wassarakidereou",
+                "Afadade",
+                "Bande",
+                "Awadade",
+                "Kpalada",
+                "Assamlade",
+                "Diboreda"
+              ]
+            },
+            {
+              "name": "Essowazina",
+              "isChefLieu": false,
+              "localities": [
+                "Alakpade",
+                "Essowazina",
+                "Aou-Mono",
+                "Sucral",
+                "Taworeda-Nima"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Sotouboua 1",
+          "chefLieuCanton": "Sotouboua",
+          "cantons": [
+            {
+              "name": "Sotouboua",
+              "isChefLieu": true,
+              "localities": [
+                "Laou",
+                "Laou-Wai",
+                "Lokou",
+                "Pya",
+                "Sekenderia",
+                "Sonde",
+                "Tchitchao",
+                "Watchalo",
+                "Wekedi",
+                "Zongo",
+                "Somieda",
+                "Badaou-Mono",
+                "Tchoide",
+                "Tchilada",
+                "Touyeda",
+                "Landa",
+                "Piyo",
+                "Feouda",
+                "Tabinde",
+                "Bouale",
+                "Egbande",
+                "Dereboua",
+                "Bogo",
+                "Banlaou",
+                "Kpeida",
+                "N’djan’fezi Tchila",
+                "Kaniamboua"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Sotouboua 2",
+          "chefLieuCanton": "Adjengre",
+          "cantons": [
+            {
+              "name": "Adjengre",
+              "isChefLieu": true,
+              "localities": [
+                "Adjengre",
+                "Kparakpara",
+                "Tembio",
+                "Akonta",
+                "Melamboua",
+                "N’djan Fezi",
+                "Komsade",
+                "Dalanda",
+                "Laoude 1",
+                "Laoude 2",
+                "Kpendjéria",
+                "Kassikade",
+                "Tchamde-Mono",
+                "Sessaro",
+                "Atatoude"
+              ]
+            },
+            {
+              "name": "Aouda",
+              "isChefLieu": false,
+              "localities": [
+                "Aouda",
+                "Kpampoure",
+                "Babade",
+                "Toukoudjou",
+                "Haloukpaboundou",
+                "Aou-Mono",
+                "Tchitchaou",
+                "Nima",
+                "Bouranda",
+                "Aou-N’gban"
+              ]
+            },
+            {
+              "name": "Titigbe",
+              "isChefLieu": false,
+              "localities": [
+                "Tittigbé",
+                "Bovolem",
+                "Hilimde Niamgoulam",
+                "Tessemon",
+                "Pouda",
+                "Pabotomade",
+                "Tchilada I",
+                "Tchilada II",
+                "Waze",
+                "Boa",
+                "Adjade",
+                "Teterou"
+              ]
+            },
+            {
+              "name": "Fazao",
+              "isChefLieu": false,
+              "localities": [
+                "Fazao",
+                "Sakou",
+                "Kaguigbara",
+                "Folo",
+                "Boungoulou",
+                "Bolohou",
+                "Souroukou"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Sotouboua 3",
+          "chefLieuCanton": "Tchebebe",
+          "cantons": [
+            {
+              "name": "Tchebebe",
+              "isChefLieu": true,
+              "localities": [
+                "Tchebebe",
+                "Fondah",
+                "Kazaboua",
+                "Kaza",
+                "Kazawai",
+                "Agombio",
+                "Abidjande",
+                "Pouwounepehe",
+                "Hezoude",
+                "Solimde",
+                "Madjatom",
+                "Tigbada",
+                "Kamboua",
+                "Yomaboua",
+                "Pouwemideou",
+                "Lamaweré"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Mo 1",
+          "chefLieuCanton": "Djarkpanga",
+          "cantons": [
+            {
+              "name": "Djarkpanga",
+              "isChefLieu": true,
+              "localities": [
+                "Solide",
+                "Wokou",
+                "Moussou-Koudjou",
+                "Tassi",
+                "Gnesimde",
+                "Mangou Kouro",
+                "Malandema",
+                "Dogode",
+                "Djarkpanga",
+                "Gnomede"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Mo 2",
+          "chefLieuCanton": "Tindjassi",
+          "cantons": [
+            {
+              "name": "Tindjassi",
+              "isChefLieu": true,
+              "localities": [
+                "Léguédé",
+                "Nabou-Kouro",
+                "Kandjo",
+                "Tchatchakou",
+                "Bodjondè",
+                "Mewedè",
+                "Ipouali",
+                "Takade",
+                "Saiboude",
+                "Gbanzaba",
+                "Kouida",
+                "Koni",
+                "Tindjasse",
+                "Adamdè"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Tchamba 1",
+          "chefLieuCanton": "Tchamba",
+          "cantons": [
+            {
+              "name": "Tchamba",
+              "isChefLieu": true,
+              "localities": [
+                "Akpowa",
+                "Boupëpo",
+                "Boutchouwa",
+                "Djarewa",
+                "Dejiwa",
+                "Doniwa",
+                "Iyiwa",
+                "Kangarawa",
+                "Kitom",
+                "Koubouni",
+                "Limamwa",
+                "Tchibarawa",
+                "Woatouwa",
+                "Zongo",
+                "Kpatakpani",
+                "Dagma",
+                "Larini",
+                "N’tchourou",
+                "Yeliwa",
+                "Dantcho",
+                "Koutchoni",
+                "Nandjoubi",
+                "Alibi I",
+                "Alibi II",
+                "Alibi III",
+                "Kitangoli",
+                "Tchekele (Alarwa)"
+              ]
+            },
+            {
+              "name": "Affem",
+              "isChefLieu": false,
+              "localities": [
+                "Affem-Boussou",
+                "Affem Kabye Kapekou (Kidjanda)"
+              ]
+            },
+            {
+              "name": "Kri-Kri",
+              "isChefLieu": false,
+              "localities": [
+                "Gueri-Malam",
+                "Kazakali",
+                "Trougode",
+                "Kola",
+                "Kominide"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Tchamba 2",
+          "chefLieuCanton": "Koussountou",
+          "cantons": [
+            {
+              "name": "Koussountou",
+              "isChefLieu": true,
+              "localities": [
+                "Koussountou",
+                "Koulomi",
+                "Teheza",
+                "Gassena",
+                "Adjamade",
+                "N’foutou",
+                "Abalode",
+                "Agbantala",
+                "Afele I",
+                "Afele II",
+                "Afele III",
+                "Souroutawi"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Tchamba 3",
+          "chefLieuCanton": "Kaboli",
+          "cantons": [
+            {
+              "name": "Kaboli",
+              "isChefLieu": true,
+              "localities": [
+                "Kaboli Goubi",
+                "Samai",
+                "Agbansikiti",
+                "Solimbia",
+                "Atafa II",
+                "Affo-Sala-Kopé"
+              ]
+            },
+            {
+              "name": "Balanka",
+              "isChefLieu": false,
+              "localities": [
+                "Balanka",
+                "Alegba",
+                "Akouta-Gogo",
+                "Naganama"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Blitta 1",
+          "chefLieuCanton": "Blitta",
+          "cantons": [
+            {
+              "name": "Blitta",
+              "isChefLieu": true,
+              "localities": [
+                "Blitta-gare",
+                "Toule",
+                "Défalé",
+                "Tchaloute",
+                "Kazacope",
+                "Kpawa",
+                "Tondja",
+                "Yaloumbe",
+                "Tchangaide",
+                "Waragni",
+                "Finade",
+                "Oyou",
+                "Adjigbe",
+                "Blitta-Losso",
+                "Blitta-village"
+              ]
+            },
+            {
+              "name": "Palaga-Gare",
+              "isChefLieu": false,
+              "localities": [
+                "Lassa",
+                "Yeloum-Lekdan",
+                "Bounatse",
+                "Agbodeka",
+                "Tchanie",
+                "Yao Cope",
+                "Yeloum-Bagna",
+                "Ataka",
+                "Pagala Gare"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Blitta 2",
+          "chefLieuCanton": "Agbandi",
+          "cantons": [
+            {
+              "name": "Langabou",
+              "isChefLieu": false,
+              "localities": [
+                "Langabou",
+                "Asoumakondji",
+                "Edjare-Kopé",
+                "Gbegue",
+                "Matekpo",
+                "Dogogble",
+                "Atikpai",
+                "Samoure-Kondji",
+                "Tchihe",
+                "Odomi",
+                "Alomagni",
+                "Agbeguinou",
+                "Koulom",
+                "Kodjogble",
+                "Koffiti",
+                "Garandi",
+                "Babame",
+                "Malomi"
+              ]
+            },
+            {
+              "name": "Agbandi",
+              "isChefLieu": true,
+              "localities": [
+                "Agbandi",
+                "Diguina",
+                "Talkade-Kopé",
+                "Dogo-Kopé",
+                "Agbandi-Toule",
+                "Djanta-Kopé",
+                "Awanga",
+                "Yamba-Kopé",
+                "Awissa-Kopé"
+              ]
+            },
+            {
+              "name": "Tchare-Baou",
+              "isChefLieu": false,
+              "localities": [
+                "Tchare-Baou",
+                "Tchare-Gnama-Gnama",
+                "Yade-Aboussa",
+                "Foudjaye-Aboussa",
+                "Yade-K",
+                "Atikpai",
+                "Tchare-Dakrokonsou",
+                "Niamtougou",
+                "Niamtougou-Atikpai",
+                "Soussoukparovi",
+                "Soussoukparognan",
+                "Siou-Kope",
+                "Kpakoute",
+                "Landro-Kopé",
+                "Egouloude",
+                "Balamkope",
+                "Djeregou"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Blitta 3",
+          "chefLieuCanton": "M'Poti",
+          "cantons": [
+            {
+              "name": "M'Poti",
+              "isChefLieu": true,
+              "localities": [
+                "M’poti",
+                "Tadjan",
+                "Tchoun-Tchoun",
+                "Elavagnon",
+                "Kabye-Koffi Kopé",
+                "Karhawe",
+                "Akpawo Kope",
+                "Dogo Kopé"
+              ]
+            },
+            {
+              "name": "Pagala-Village",
+              "isChefLieu": false,
+              "localities": [
+                "Pagala-Village",
+                "Pagala Toumegbe",
+                "Anemagne",
+                "Akoura",
+                "Yovo-Kopé"
+              ]
+            },
+            {
+              "name": "Atchintse",
+              "isChefLieu": false,
+              "localities": [
+                "Atchintse",
+                "Assoukoko",
+                "Alele",
+                "Yourourou",
+                "Bedibagnan"
+              ]
+            },
+            {
+              "name": "Diguengue",
+              "isChefLieu": false,
+              "localities": [
+                "Diguengue",
+                "N’gobo Aboussoum-Kopé"
+              ]
+            },
+            {
+              "name": "Dikpeleou",
+              "isChefLieu": false,
+              "localities": [
+                "Dikpeleou"
+              ]
+            },
+            {
+              "name": "Katchenke",
+              "isChefLieu": false,
+              "localities": [
+                "Katchenke",
+                "Kelebo",
+                "Assouma Guedema",
+                "Koui"
+              ]
+            },
+            {
+              "name": "Tchifama",
+              "isChefLieu": false,
+              "localities": [
+                "Tchifama"
+              ]
+            },
+            {
+              "name": "Tintchro",
+              "isChefLieu": false,
+              "localities": [
+                "Tintchro",
+                "N’kengbe",
+                "Lalamila",
+                "Kwassidame"
+              ]
+            },
+            {
+              "name": "Welly",
+              "isChefLieu": false,
+              "localities": [
+                "Welly",
+                "Akpararoul",
+                "Natchevi",
+                "Okouwai",
+                "Batoketetou-Kopé",
+                "Datcha-Kopé",
+                "Lakougnon-Kopé",
+                "Bouraima-Kopé",
+                "Tuwide"
+              ]
+            },
+            {
+              "name": "Yegue",
+              "isChefLieu": false,
+              "localities": [
+                "Yegue",
+                "N’konkoa",
+                "Toumoulmou",
+                "Tchifama-Yegue"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Plateaux",
+      "communes": [
+        {
+          "name": "Ogou 1",
+          "chefLieuCanton": "Atakpame",
+          "cantons": [
+            {
+              "name": "Gnagna",
+              "isChefLieu": false,
+              "localities": [
+                "Gnagna",
+                "Etoiles",
+                "Agbonou campement",
+                "Kamina",
+                "Agbonou CEET",
+                "Agbonou gare",
+                "Agbonou Kéta",
+                "Agbonou Kpota",
+                "Agbonou Lycée",
+                "Agbofon",
+                "Haoussa Zongo",
+                "Kossi Kiti",
+                "Lom nava bas",
+                "Lomnava haut",
+                "Nyékonakpoè",
+                "Adotesse",
+                "Awoyo",
+                "Talo"
+              ]
+            },
+            {
+              "name": "Djama",
+              "isChefLieu": false,
+              "localities": [
+                "Kotokoli Zongo",
+                "Djama-Atakpamé",
+                "Sada",
+                "Adougbélan",
+                "Atakpamé ville",
+                "Bocco",
+                "Madjemakou"
+              ]
+            },
+            {
+              "name": "Houdou",
+              "isChefLieu": false,
+              "localities": [
+                "Houdou",
+                "Doulassamé",
+                "Résidence",
+                "Agotohui",
+                "Awagomé",
+                "Gbékon",
+                "Foukotê",
+                "Lodji"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Ogou 2",
+          "chefLieuCanton": "Datcha",
+          "cantons": [
+            {
+              "name": "Katore",
+              "isChefLieu": false,
+              "localities": [
+                "Djonougbé",
+                "Katoré",
+                "Kélèkpè",
+                "N’taré",
+                "Kpakpo",
+                "Lassegnon",
+                "Tadi-kopé"
+              ]
+            },
+            {
+              "name": "Akpare",
+              "isChefLieu": false,
+              "localities": [
+                "Akparé",
+                "Assanté",
+                "Ilama (Agbodrafo)",
+                "Kougnonwou",
+                "Nangbéto"
+              ]
+            },
+            {
+              "name": "Datcha",
+              "isChefLieu": true,
+              "localities": [
+                "Avete Datcha"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Ogou 3",
+          "chefLieuCanton": "Glei",
+          "cantons": [
+            {
+              "name": "Glei",
+              "isChefLieu": true,
+              "localities": [
+                "Abessanhou",
+                "Adanka",
+                "Gléi",
+                "Agborou",
+                "Atakpara",
+                "Ayolé",
+                "Badji",
+                "Datcha Atikpayi",
+                "Gbébe",
+                "Ilé sama",
+                "Kpégnon Atikiti",
+                "Madjémakou",
+                "Médjangni",
+                "Odori",
+                "Kpogna I",
+                "Tobosse"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Ogou 4",
+          "chefLieuCanton": "Ountivou",
+          "cantons": [
+            {
+              "name": "Ountivou",
+              "isChefLieu": true,
+              "localities": [
+                "Homagan",
+                "Ountivou"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Anie 1",
+          "chefLieuCanton": "Anie",
+          "cantons": [
+            {
+              "name": "Anie",
+              "isChefLieu": true,
+              "localities": [
+                "Bansa",
+                "Agodjololo I",
+                "Agodjololo II",
+                "Alamassou",
+                "Anié",
+                "Djangbassou",
+                "Doté kopé",
+                "Kolo-kopé",
+                "Kolor-kopé",
+                "Kpéhoun I",
+                "Kpéhoun II",
+                "Kpendélé",
+                "Mentekpé",
+                "Niamtougou-kopé",
+                "Yiboè-kopé"
+              ]
+            },
+            {
+              "name": "Pallakoko",
+              "isChefLieu": false,
+              "localities": [
+                "Akaba plateau",
+                "Akabassim",
+                "Alekopé",
+                "Pallokoko",
+                "Sonde",
+                "Tchakpala",
+                "Toïgbo"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Anie 2",
+          "chefLieuCanton": "Adogbenou",
+          "cantons": [
+            {
+              "name": "Adogbenou",
+              "isChefLieu": true,
+              "localities": [
+                "Abalo-kopé",
+                "Adogbeno",
+                "Afole",
+                "Agbato",
+                "Agbota",
+                "Gbagbadjakou",
+                "Hode",
+                "Kpatala",
+                "Oke hode",
+                "Okeloukoutou",
+                "Tchagritchakpa",
+                "Wanou-kopé"
+              ]
+            },
+            {
+              "name": "Atchinedji",
+              "isChefLieu": false,
+              "localities": [
+                "Atchinedji-adido",
+                "Gbegnafe-sada"
+              ]
+            },
+            {
+              "name": "Glito",
+              "isChefLieu": false,
+              "localities": [
+                "Glito"
+              ]
+            },
+            {
+              "name": "Afeye Kopta",
+              "isChefLieu": false,
+              "localities": [
+                "Afeye Kpota",
+                "Djida"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Est-Mono 1",
+          "chefLieuCanton": "Elavagnon",
+          "cantons": [
+            {
+              "name": "Elavagnon",
+              "isChefLieu": true,
+              "localities": [
+                "Zone résidentielle",
+                "Zongo",
+                "Kossi-kopé",
+                "Akpanté",
+                "Amédéka",
+                "Akaba",
+                "Lomnava",
+                "Okoutawaya",
+                "Camp",
+                "Anani-kopé",
+                "Nimon kopé",
+                "Camp mutualiste",
+                "Djokpé",
+                "Landa-kopé",
+                "Lama kara-kopé",
+                "Sama kopé",
+                "Efoufami",
+                "Ogou kolidé",
+                "Ogou adibo",
+                "Alabadè I",
+                "Alabadè II",
+                "Togodo"
+              ]
+            },
+            {
+              "name": "Gbadjahe",
+              "isChefLieu": false,
+              "localities": [
+                "Awoyo-kopé",
+                "Gbadjahè"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Est-Mono 2",
+          "chefLieuCanton": "Moretan-Igberioko",
+          "cantons": [
+            {
+              "name": "Moretan-Igberioko",
+              "isChefLieu": true,
+              "localities": [
+                "Agan",
+                "Agodeka",
+                "Degou",
+                "Dogba",
+                "Fodjaye",
+                "Ilekohan",
+                "Issati",
+                "Kagnamé",
+                "Matragbadja",
+                "Morétan",
+                "Ofè awo",
+                "Tchékita",
+                "Yébou- yébou"
+              ]
+            },
+            {
+              "name": "Badin-Cope",
+              "isChefLieu": false,
+              "localities": [
+                "Aguéré",
+                "Aloko",
+                "Badin-kopé",
+                "Eweran",
+                "Fangodo",
+                "Kokolo",
+                "Lom Nava (Yanda)",
+                "Ogou Alla",
+                "Oligo",
+                "Modokouté",
+                "Yanda"
+              ]
+            },
+            {
+              "name": "Kamina",
+              "isChefLieu": false,
+              "localities": [
+                "Adjogba",
+                "Afodji",
+                "Bassan-kopé",
+                "Eko",
+                "Igboloudja",
+                "Kamina",
+                "Konadabo",
+                "Ogou Assolikpo",
+                "Ogou Kinko"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Est-Mono 3",
+          "chefLieuCanton": "Nyamassila",
+          "cantons": [
+            {
+              "name": "Nyamassila",
+              "isChefLieu": true,
+              "localities": [
+                "Aleka-kopé",
+                "Alfa-kopé",
+                "Avakodja",
+                "Gaougblé",
+                "Kokoté",
+                "Nyamassila"
+              ]
+            },
+            {
+              "name": "Kpessi",
+              "isChefLieu": false,
+              "localities": [
+                "Atikpai",
+                "Kpéssi"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Kloto 1",
+          "chefLieuCanton": "Kpalime",
+          "cantons": [
+            {
+              "name": "Agome-Kpalime",
+              "isChefLieu": false,
+              "localities": [
+                "Kusuntu",
+                "Novisi",
+                "Kpégolonou",
+                "Nyivémé",
+                "Kpodzi",
+                "Lomnava",
+                "Tsivé",
+                "Numétu-kondji",
+                "Atakpamé-kondji",
+                "Zongo",
+                "Tsihinu",
+                "Nogo",
+                "Kpogadzi",
+                "Agoè-Kodzi",
+                "Gakpodzi",
+                "Afiodenyigba-kodzi",
+                "Dzodzekodzi",
+                "Kpéta",
+                "Domè",
+                "Kliguè-kodzi",
+                "Sam-kodzi",
+                "Totsoanyi",
+                "Zomayi",
+                "Zomayi-kpota",
+                "Xlétivi-kodzi",
+                "Adédzénu",
+                "Djidjolé",
+                "Dzogadzé",
+                "Agogomé",
+                "Avuzé-komé",
+                "Alhamdou",
+                "Détidéké novisi",
+                "Dar-es-salam",
+                "Agbator",
+                "Woumé"
+              ]
+            },
+            {
+              "name": "Hanyigba",
+              "isChefLieu": false,
+              "localities": [
+                "Hanyigba dugan",
+                "Hanyigban todji"
+              ]
+            },
+            {
+              "name": "Tove",
+              "isChefLieu": false,
+              "localities": [
+                "Agbéssia",
+                "Ati",
+                "Tové Ahoundjo",
+                "Tové Dzigbé"
+              ]
+            },
+            {
+              "name": "Kpadape",
+              "isChefLieu": false,
+              "localities": [
+                "Agotimekopé",
+                "Kpimé Hloma",
+                "Kpimé Séva",
+                "Kpimé Todzi (Blifou)",
+                "Kpimé Tomégbé",
+                "Kpimé Woumé"
+              ]
+            },
+            {
+              "name": "Gbalave",
+              "isChefLieu": false,
+              "localities": [
+                "Ahoudjo",
+                "Avéno",
+                "Tsadomé",
+                "Volovoè"
+              ]
+            },
+            {
+              "name": "Wome",
+              "isChefLieu": false,
+              "localities": [
+                "Fiomaké Todji",
+                "Womé"
+              ]
+            },
+            {
+              "name": "Tome",
+              "isChefLieu": false,
+              "localities": [
+                "Avého-Kpéta",
+                "Agripa-Todzi",
+                "Tomé",
+                "Tsokpo-kopé"
+              ]
+            },
+            {
+              "name": "Klo Mayondi",
+              "isChefLieu": false,
+              "localities": [
+                "Djogbati",
+                "Tsapenu",
+                "Klonyigbé",
+                "Kpaliam"
+              ]
+            },
+            {
+              "name": "Yeviepe",
+              "isChefLieu": false,
+              "localities": [
+                "Haté",
+                "Fiopémé",
+                "Apessivemé",
+                "Montenyigbé",
+                "Zaguéra"
+              ]
+            },
+            {
+              "name": "Nyive",
+              "isChefLieu": false,
+              "localities": []
+            },
+            {
+              "name": "Atsave",
+              "isChefLieu": false,
+              "localities": [
+                "Atsavé",
+                "Dzigbé",
+                "Dzogbomé",
+                "Tokpuidomé"
+              ]
+            },
+            {
+              "name": "Yokele",
+              "isChefLieu": false,
+              "localities": [
+                "Agnako",
+                "Bamé",
+                "Atsati",
+                "Atchavé"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Kloto 2",
+          "chefLieuCanton": "Lavie",
+          "cantons": [
+            {
+              "name": "Lavie",
+              "isChefLieu": true,
+              "localities": [
+                "Agoviépé",
+                "Apédomé",
+                "Huimé"
+              ]
+            },
+            {
+              "name": "Kpime",
+              "isChefLieu": false,
+              "localities": [
+                "Agotimékopé",
+                "Kpimé Hloma",
+                "Kpimé Séva",
+                "Kpimé Todzi (Blifou)",
+                "Kpimé Tomégbé",
+                "Kpimé Woumé"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Kloto 3",
+          "chefLieuCanton": "Kouma",
+          "cantons": [
+            {
+              "name": "Kouma",
+              "isChefLieu": true,
+              "localities": [
+                "Kouma Apéyémé",
+                "Kouma Apoti",
+                "Kouma Dounyo",
+                "KoumaKonda",
+                "Kouma Tokpli",
+                "Kouma Adamé",
+                "Kouma Bala",
+                "Kouma Tsamé",
+                "Kouma Tsamé Totsi"
+              ]
+            },
+            {
+              "name": "Agome-Yoh",
+              "isChefLieu": false,
+              "localities": [
+                "Agomè-Yoh",
+                "Agomè-Tomegbé",
+                "Kame Tonou"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Kpele 1",
+          "chefLieuCanton": "Adete",
+          "cantons": [
+            {
+              "name": "Kpele-Novive",
+              "isChefLieu": false,
+              "localities": [
+                "Adéta",
+                "Adeta-Kodémé",
+                "Adéta-Tséfi",
+                "Adéta-Wetsi",
+                "Atimé",
+                "Bémé",
+                "Tsiko"
+              ]
+            },
+            {
+              "name": "Kpele Dawlotou",
+              "isChefLieu": false,
+              "localities": [
+                "Tutu"
+              ]
+            },
+            {
+              "name": "Kpele-Akata",
+              "isChefLieu": false,
+              "localities": [
+                "Akata Adagali",
+                "Akata Adamé",
+                "Akata Akpokli",
+                "Akata Djokpé",
+                "Akata Kanan"
+              ]
+            },
+            {
+              "name": "Kpele-Govie",
+              "isChefLieu": false,
+              "localities": [
+                "Govié Huimé",
+                "Kpélé Govié Apégamé",
+                "Kpélé Govié Konda"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Kpele 2",
+          "chefLieuCanton": "Kpele Ele",
+          "cantons": [
+            {
+              "name": "Kpele-Nord",
+              "isChefLieu": false,
+              "localities": [
+                "Elé"
+              ]
+            },
+            {
+              "name": "Kpele-Kame",
+              "isChefLieu": false,
+              "localities": [
+                "Agavé",
+                "Dzogbé Puimé I",
+                "Dzogbé Puimé II",
+                "Goudévé Agoté",
+                "Goudévé Avého"
+              ]
+            },
+            {
+              "name": "Kpele-Gbaledze",
+              "isChefLieu": false,
+              "localities": [
+                "Anoum",
+                "Dafo",
+                "Dzanikpe",
+                "Kayi",
+                "Kponvié",
+                "Tsavié"
+              ]
+            },
+            {
+              "name": "Kpele-Dutoe",
+              "isChefLieu": false,
+              "localities": [
+                "Agbanou",
+                "Agotè"
+              ]
+            },
+            {
+              "name": "Kpele-Centre (Goudeve)",
+              "isChefLieu": false,
+              "localities": [
+                "Dougba",
+                "Goudévé",
+                "Hlonvié"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Agou 1",
+          "chefLieuCanton": "Agou-Tavie",
+          "cantons": [
+            {
+              "name": "Agou-Tavie",
+              "isChefLieu": true,
+              "localities": [
+                "Akoumawu",
+                "Apégamé",
+                "Plantation",
+                "Tomégbé"
+              ]
+            },
+            {
+              "name": "Gadja",
+              "isChefLieu": false,
+              "localities": [
+                "Adina-kopé",
+                "Agoé Akodesséwa",
+                "Agokplamé",
+                "Avétonou",
+                "Egbi-Kopé",
+                "Gadja",
+                "Gadjawukpé",
+                "Gadzagan",
+                "Kolo kpando",
+                "Missawomé",
+                "Kologan",
+                "Makou mavo",
+                "Messiwobé",
+                "Zozo kondji"
+              ]
+            },
+            {
+              "name": "Agou-Yiboe",
+              "isChefLieu": false,
+              "localities": [
+                "Agohoè",
+                "Agou Yiboè (Fiadomé)",
+                "Avédjé",
+                "Blakpa",
+                "Kati",
+                "Pétsi",
+                "Xevi komé",
+                "Zionou"
+              ]
+            },
+            {
+              "name": "Agou-Akplolo",
+              "isChefLieu": false,
+              "localities": [
+                "Akplolo wogbé",
+                "Edah/Ekra",
+                "Tohoun"
+              ]
+            },
+            {
+              "name": "Agou-Kebo",
+              "isChefLieu": false,
+              "localities": [
+                "Kébo djigbé",
+                "Agou Kébo Dogbadzi",
+                "Apéyémé",
+                "Domepémé",
+                "Agbladomé",
+                "Dalavé",
+                "Kébo kpéta",
+                "Kébo-toè"
+              ]
+            },
+            {
+              "name": "Agou-Atigbe",
+              "isChefLieu": false,
+              "localities": [
+                "Abayémé",
+                "Atigbé- Zogbépimé",
+                "Zofié"
+              ]
+            },
+            {
+              "name": "Agou-Nyogbo-Agbetsiko",
+              "isChefLieu": false,
+              "localities": [
+                "Agou Nyogbo Agbétiko"
+              ]
+            },
+            {
+              "name": "Agou-Nyogbo Dzidjole",
+              "isChefLieu": false,
+              "localities": [
+                "Agou Nyogbo"
+              ]
+            },
+            {
+              "name": "Agotime-Nord",
+              "isChefLieu": false,
+              "localities": [
+                "Adamé",
+                "Agotimé Adamé",
+                "Agotimé Nyitoé",
+                "Agotimé Zoukpé",
+                "Akoumassé",
+                "Bludo kopé",
+                "Glikpo",
+                "Kpodjahon"
+              ]
+            },
+            {
+              "name": "Assahoun-Fiagbe",
+              "isChefLieu": false,
+              "localities": [
+                "Agbavé",
+                "Anyigbé",
+                "Assahoun Fiagbé",
+                "Bavié",
+                "Dzigbé"
+              ]
+            },
+            {
+              "name": "Klonou",
+              "isChefLieu": false,
+              "localities": [
+                "Atigofi",
+                "Atsadomé",
+                "Avéwui",
+                "Guedji",
+                "Hlomé",
+                "Somé"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Agou 2",
+          "chefLieuCanton": "Amoussoukope",
+          "cantons": [
+            {
+              "name": "Amoussoukope",
+              "isChefLieu": true,
+              "localities": [
+                "Agbadzi",
+                "Amoussoukopé",
+                "Atiyi",
+                "Damadé",
+                "Gblekopé",
+                "Kodjé",
+                "Wounougba",
+                "Wudzralé",
+                "Wutégblé"
+              ]
+            },
+            {
+              "name": "Adzakpa",
+              "isChefLieu": false,
+              "localities": [
+                "Adzakpa",
+                "Agoudouvou",
+                "Deti Deke (Gbédé)",
+                "Lankui",
+                "Letou-kopé",
+                "Wodomé"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Danyi 1",
+          "chefLieuCanton": "Danyi Apeyeme",
+          "cantons": [
+            {
+              "name": "Danyi-Atigba",
+              "isChefLieu": false,
+              "localities": [
+                "Adoglixo",
+                "Afiadényigba",
+                "Afugbadzé",
+                "Apéyémé (Bassapé)",
+                "Atigba",
+                "Babahoé",
+                "Dzogbégan",
+                "Evimé",
+                "Gbaladzé",
+                "Médévunui",
+                "Mempeasem",
+                "N’Dzakli",
+                "Todomé (Dalavé)",
+                "Tovi",
+                "Wétropé"
+              ]
+            },
+            {
+              "name": "Danyi-Kakpa",
+              "isChefLieu": false,
+              "localities": [
+                "Dzedramé",
+                "Gabi",
+                "Kakpa",
+                "Kétémé",
+                "Koudzragan",
+                "Koudzravi",
+                "N’Digbé"
+              ]
+            },
+            {
+              "name": "Yikpa",
+              "isChefLieu": false,
+              "localities": [
+                "Agamé",
+                "Agoumatsa-Todji",
+                "Kponoé",
+                "Yikpa-Anyigbé",
+                "Yikpa Dzigbé",
+                "Yikpa-Nyuimabou"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Danyi 2",
+          "chefLieuCanton": "Danyi-Elavagnon",
+          "cantons": [
+            {
+              "name": "Danyi-Elavagnon",
+              "isChefLieu": true,
+              "localities": [
+                "Agbébénoxoè",
+                "Amouta",
+                "Bavé",
+                "Bossopé",
+                "Danyimé",
+                "Edzeré",
+                "Edzere-Agokpo",
+                "Elavagnon"
+              ]
+            },
+            {
+              "name": "Ahlon",
+              "isChefLieu": false,
+              "localities": [
+                "Agamé",
+                "Ahlon-Bogo",
+                "Ahlon-Dénou",
+                "Akayo I",
+                "Akayo II",
+                "Awunadzasi",
+                "Iba (usabini)",
+                "Itobolé",
+                "Sasssanou",
+                "(Ilogo)",
+                "Tinipe (Edoublilé)"
+              ]
+            },
+            {
+              "name": "Dany-Kpeto-Evita",
+              "isChefLieu": false,
+              "localities": [
+                "Danyi-Akpaligo",
+                "Danyi-Ankouvi",
+                "Danyi-Dafo",
+                "Danyi-Hihéatro",
+                "Danyi-Kpéto",
+                "Danyi-Nyanya",
+                "Danyi-Woevé",
+                "Togloxo (Danyi Tokpè)"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Haho 1",
+          "chefLieuCanton": "Notse",
+          "cantons": [
+            {
+              "name": "Notse",
+              "isChefLieu": true,
+              "localities": [
+                "Adimé",
+                "Alinou",
+                "Agbaladomé",
+                "Batoumé",
+                "Ekli",
+                "Kpevé",
+                "Tsravekoé"
+              ]
+            },
+            {
+              "name": "Dalia",
+              "isChefLieu": false,
+              "localities": [
+                "Adakakpé",
+                "Amakpapé",
+                "Atsavé",
+                "Dalia Begbé",
+                "Djekloé",
+                "Kloégnamé",
+                "Kpélé",
+                "Todomé",
+                "Tsavé"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Haho 2",
+          "chefLieuCanton": "Asrama",
+          "cantons": [
+            {
+              "name": "Asrama",
+              "isChefLieu": true,
+              "localities": [
+                "Adjakpahoé marché",
+                "Adjakpahoé Toyinouho",
+                "Asrama",
+                "Gbowle-Azamé",
+                "Gbowlé",
+                "Kamé",
+                "Siyimé",
+                "Tététou"
+              ]
+            },
+            {
+              "name": "Djemegni",
+              "isChefLieu": false,
+              "localities": [
+                "Djémégni",
+                "Kpové marché",
+                "Kpové village",
+                "Migahoé",
+                "Tsagba",
+                "Tsagba Kponou"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Haho 3",
+          "chefLieuCanton": "Kpedome",
+          "cantons": [
+            {
+              "name": "Kpedome",
+              "isChefLieu": true,
+              "localities": [
+                "Alati",
+                "Agbati",
+                "Agbati gare",
+                "Akpakpakpé",
+                "Avovlokpé",
+                "Bako-kopé",
+                "Paris",
+                "Kablikpé",
+                "Rodokpé",
+                "Somonekopé"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Haho 4",
+          "chefLieuCanton": "Wahala",
+          "cantons": [
+            {
+              "name": "Wahala",
+              "isChefLieu": true,
+              "localities": [
+                "Kalabe (Mouzoukpon)",
+                "Kokpli",
+                "Wahala",
+                "Wuilehoé"
+              ]
+            },
+            {
+              "name": "Kpegnon (Haito)",
+              "isChefLieu": false,
+              "localities": [
+                "Agodomé",
+                "Baya-kopé",
+                "Haito",
+                "Hayefor",
+                "Kpégnon Adja",
+                "Toklolo"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Moyen Mono 1",
+          "chefLieuCanton": "Tohoun",
+          "cantons": [
+            {
+              "name": "Tohoun",
+              "isChefLieu": true,
+              "localities": [
+                "Adankpodji",
+                "Adanléhou I",
+                "Adanléhou II",
+                "Adjikamé",
+                "Ahoékéhoé",
+                "Alovikoti",
+                "Ayissanhoé",
+                "Begbadzi",
+                "Betoumé",
+                "Dakanmé",
+                "Dékouhoué",
+                "Dékpohoé",
+                "Fangnonhoé",
+                "Goudohoé",
+                "Hétigomé",
+                "Hometowouhoé",
+                "Koevihoé",
+                "Koutsin",
+                "Kpoyizouhoé",
+                "Lokossa",
+                "Nyekonakpoé",
+                "Téléhoé",
+                "Tohoun",
+                "Tohougan I",
+                "Tohoungan II",
+                "Abayamé",
+                "Adanyihohoé",
+                "Aglamassoé",
+                "Deglehoé",
+                "Dogbalouhoé",
+                "Douvihoé",
+                "Essounhoé",
+                "Fanglohoé",
+                "Gagandéhoé",
+                "Gbondjinhoé",
+                "Honouhoé",
+                "Konouhoé",
+                "Kossikopé",
+                "Tchinawouhoé",
+                "Tonoudehoé",
+                "Wagba"
+              ]
+            },
+            {
+              "name": "Tado",
+              "isChefLieu": false,
+              "localities": [
+                "Adodohoé",
+                "Aklotsi",
+                "Alagbamé",
+                "Avédji",
+                "Awouleté",
+                "Dekadé",
+                "Dogblodihoé",
+                "Fantomé",
+                "Gbogbo",
+                "Hanlimé",
+                "Hodjigéhoé",
+                "Klikomé",
+                "Kpakpéhoé",
+                "Kpatsivemé",
+                "Kpégodo",
+                "Kpéyi",
+                "Lom Mey Azanhoé",
+                "Lonsimé",
+                "Sossouhoé",
+                "Tado",
+                "Tchodohoé (Monota)",
+                "Vodzémé",
+                "Woefiomé"
+              ]
+            },
+            {
+              "name": "Ahassome",
+              "isChefLieu": false,
+              "localities": [
+                "Ahassomé",
+                "Akémé",
+                "Béssamé",
+                "Daganhoé",
+                "Fantchaohoé",
+                "Gamé",
+                "Kpabahoé",
+                "Kpédahoé",
+                "Kpetsehoé",
+                "Kpodoudji",
+                "Tsoukouhoé",
+                "Walimé"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Moyen Mono 2",
+          "chefLieuCanton": "Kpekleme",
+          "cantons": [
+            {
+              "name": "Kpekleme",
+              "isChefLieu": true,
+              "localities": [
+                "Agogomé",
+                "Amédégbé",
+                "Atifoutoudahoé",
+                "Avédzémé",
+                "Bovimé",
+                "Chiyimé",
+                "Détokpo",
+                "Djidandounou",
+                "Eklohoé",
+                "Essehoé",
+                "Katahoé",
+                "Kativou",
+                "Katomé",
+                "Koussramé",
+                "Kpahloehoé",
+                "Kpékplémé",
+                "Mangoti",
+                "Mégnontchihoé",
+                "Waligba"
+              ]
+            },
+            {
+              "name": "Saligbe",
+              "isChefLieu": false,
+              "localities": [
+                "Afotrokpui",
+                "Azévou",
+                "Bokohoé",
+                "Botokohoé",
+                "Dénouhoé",
+                "Djikamé",
+                "Doloumé",
+                "Huizimé I",
+                "Huisimé II",
+                "Kpokémé",
+                "Kpomé",
+                "Saligbé",
+                "Sogbahoé",
+                "Zakada",
+                "Zassa"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Amou 1",
+          "chefLieuCanton": "Ouma-Amlame",
+          "cantons": [
+            {
+              "name": "Ouma-Amlame",
+              "isChefLieu": true,
+              "localities": [
+                "Adjahun",
+                "Agadji",
+                "Amlamé",
+                "Ezimé",
+                "Kpalogo",
+                "Kpète",
+                "Oulita Plateau"
+              ]
+            },
+            {
+              "name": "Imle",
+              "isChefLieu": false,
+              "localities": [
+                "Adina",
+                "Adiva",
+                "Ayomé",
+                "Dédomé",
+                "Edifou",
+                "Gnassam-kopé",
+                "Kotogna-Kopé",
+                "Koutoukpa"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Amou 2",
+          "chefLieuCanton": "Amou-Oblo",
+          "cantons": [
+            {
+              "name": "Amou-Oblo",
+              "isChefLieu": true,
+              "localities": [
+                "Amou-Oblo",
+                "Elo",
+                "Ofounagbo",
+                "Oloutokou",
+                "Patatoukou",
+                "Sodo"
+              ]
+            },
+            {
+              "name": "Ekpegnon",
+              "isChefLieu": false,
+              "localities": [
+                "Adogli",
+                "Agbogboli",
+                "Ekpégnon vakpo",
+                "Nyilé",
+                "Onyawlou"
+              ]
+            },
+            {
+              "name": "Kpategan",
+              "isChefLieu": false,
+              "localities": [
+                "Agnamouto",
+                "Bassè",
+                "Enagbédjé",
+                "Essovi kopé",
+                "Igbowou-Amou",
+                "Kougblenoukopé",
+                "Kpatègan",
+                "Ogbatanwlou",
+                "Tchefoukè-Aza",
+                "Zavé"
+              ]
+            },
+            {
+              "name": "Patatoukou",
+              "isChefLieu": false,
+              "localities": [
+                "Patatoukou I",
+                "Patatoukou II",
+                "Kadoasso-Copé",
+                "Laré-Copé",
+                "Katsavé",
+                "Kanta",
+                "Salamkpa-Copé",
+                "Kpinkpingré",
+                "Assaïh-Copé",
+                "Tegrou-Kopé."
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Amou 3",
+          "chefLieuCanton": "Hiheatro",
+          "cantons": [
+            {
+              "name": "Hiheatro",
+              "isChefLieu": true,
+              "localities": [
+                "Afidegnigban",
+                "Agbozoumé",
+                "Agomaza",
+                "Apédomé",
+                "Apeyetogblé",
+                "Azafi",
+                "Bakpété",
+                "Démadéli",
+                "Démadéli-Ekéto",
+                "Démé",
+                "Bidowou (Agbanaka-kopé)",
+                "Doufio",
+                "Elavanyo",
+                "Goudévé",
+                "Gougou Lom Nava",
+                "Hihéatro",
+                "Idifou",
+                "Iwa Apégamé",
+                "Iwassi",
+                "Iwlobo I",
+                "Iwlobo II",
+                "Kanoukopé",
+                "Kodjo-Aza",
+                "Mouna",
+                "Oga",
+                "Okpahoué",
+                "Ougbo",
+                "Ougbo Ali",
+                "Oulatché",
+                "Sagouda",
+                "Tchakpali",
+                "Yoro"
+              ]
+            },
+            {
+              "name": "Game",
+              "isChefLieu": false,
+              "localities": [
+                "Adjassiwoewoé",
+                "Bato",
+                "Gamé",
+                "Gnamassilé",
+                "Ibéfo",
+                "Iliki-dzebé",
+                "Iliko-ogomé",
+                "Iliko-tomégbé",
+                "Kadzape-Gbétiya",
+                "Kpètè-Mava",
+                "Mava",
+                "Obuevawou",
+                "Okpate I",
+                "Okpaté II",
+                "Okpaté-Olodji",
+                "Otadi sevia"
+              ]
+            },
+            {
+              "name": "Temedja",
+              "isChefLieu": false,
+              "localities": [
+                "Ebeva",
+                "Evou-Apégamé",
+                "Glélou",
+                "Idao",
+                "Témédja",
+                "Témé-Otowou",
+                "Yaokopé"
+              ]
+            },
+            {
+              "name": "Otadi",
+              "isChefLieu": false,
+              "localities": [
+                "Alawousso",
+                "Beteyi",
+                "Didokpo",
+                "Djalouma",
+                "Edoko",
+                "Gbeko",
+                "Illico",
+                "Itokoube",
+                "Okama",
+                "Okpakou",
+                "Otadi",
+                "Owanibè",
+                "Yadè-Alifi",
+                "Yadè Apégamé",
+                "Yalla"
+              ]
+            },
+            {
+              "name": "Avedji-Itadi",
+              "isChefLieu": false,
+              "localities": [
+                "Adjigo",
+                "Agbodomodji",
+                "Atigozo",
+                "Avedjé",
+                "Okafou"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Wawa 1",
+          "chefLieuCanton": "Badou",
+          "cantons": [
+            {
+              "name": "Badou",
+              "isChefLieu": true,
+              "localities": [
+                "Agbo-kopé",
+                "Anani-kopé",
+                "Anonoé",
+                "Badou",
+                "Badou Dzindzi",
+                "Johnson-kopé"
+              ]
+            },
+            {
+              "name": "Tomegbe",
+              "isChefLieu": false,
+              "localities": [
+                "Adomi Abra",
+                "Akloa",
+                "Bethel",
+                "Tomégbé",
+                "Wobé"
+              ]
+            },
+            {
+              "name": "Kessibo",
+              "isChefLieu": false,
+              "localities": [
+                "Abrewankor",
+                "Kessibo",
+                "Kessibo Dzodzi",
+                "Kessibo Wawa",
+                "N’Taré kopé",
+                "Totamé",
+                "Wamba-kopé"
+              ]
+            },
+            {
+              "name": "Kpete-Bena",
+              "isChefLieu": false,
+              "localities": [
+                "Kpété Atikpa",
+                "Kpété Bena",
+                "Aboreh",
+                "Mangbé",
+                "Ménou",
+                "Kpété Bibi",
+                "Kpeté Maflo",
+                "Kpété Mempassem",
+                "Kpété Zogbé",
+                "Mangoassi"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Wawa 2",
+          "chefLieuCanton": "Gbadi-N’Kugna",
+          "cantons": [
+            {
+              "name": "Gbadi-N’Kugna",
+              "isChefLieu": true,
+              "localities": [
+                "Enawoè",
+                "Djogbé-kopé",
+                "Gbadi N’kougna",
+                "Otsoana",
+                "Ona",
+                "Zomenou-kopé"
+              ]
+            },
+            {
+              "name": "Eketo",
+              "isChefLieu": false,
+              "localities": [
+                "Agadja",
+                "Ekéto",
+                "Ekéto Elavanyo",
+                "Gbadi Gawodo",
+                "Omoutchi"
+              ]
+            },
+            {
+              "name": "Gobe",
+              "isChefLieu": false,
+              "localities": [
+                "Agbo-kopé",
+                "Adomi Plateaux (Abra)",
+                "Doumé",
+                "Gobè",
+                "Onyawou Enyalavassé"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Wawa 3",
+          "chefLieuCanton": "Okou",
+          "cantons": [
+            {
+              "name": "Okou",
+              "isChefLieu": true,
+              "localities": [
+                "Béna plateaux",
+                "Okou",
+                "Zongo Yéyé"
+              ]
+            },
+            {
+              "name": "Klabe-Efoukpa",
+              "isChefLieu": false,
+              "localities": [
+                "Adossou",
+                "Azafi",
+                "Bénali",
+                "Klabè Soto",
+                "Klabè Adapé",
+                "Klabè Apégamé",
+                "Klabèe Efoukpa",
+                "Otandjobo",
+                "Todomé",
+                "Zogbégan"
+              ]
+            },
+            {
+              "name": "Ounabe",
+              "isChefLieu": false,
+              "localities": [
+                "Imoussa",
+                "Oudjè",
+                "Ounabè"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Akebou 1",
+          "chefLieuCanton": "Kougnohou",
+          "cantons": [
+            {
+              "name": "Kougnohou",
+              "isChefLieu": true,
+              "localities": [
+                "Atekpo",
+                "Atigoza",
+                "Dakan",
+                "Karakonkou (Titiwui)",
+                "Kougnohou",
+                "Lofo loko",
+                "Mango",
+                "Veh Mangoassi",
+                "Veh N’kougna"
+              ]
+            },
+            {
+              "name": "Djon",
+              "isChefLieu": false,
+              "localities": [
+                "Ayagba",
+                "Djon",
+                "Djon adapé",
+                "Dzakpodji",
+                "Dzitriamé",
+                "Esséleké",
+                "Hohoé",
+                "Kotora",
+                "Kpalavé Gbohoho",
+                "Kpalavé Gboyéhé",
+                "Tchakpali",
+                "Tikémou",
+                "Tsafè"
+              ]
+            },
+            {
+              "name": "Gbende",
+              "isChefLieu": false,
+              "localities": [
+                "Aka",
+                "Atchaka Gbéné",
+                "Brounfou",
+                "Gbendé",
+                "Kabo"
+              ]
+            },
+            {
+              "name": "Yalla",
+              "isChefLieu": false,
+              "localities": [
+                "Alelè",
+                "Foto hoho",
+                "Sokoundé",
+                "Sasanfo",
+                "Yalla"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Akebou 2",
+          "chefLieuCanton": "Kamina-Akebou",
+          "cantons": [
+            {
+              "name": "Kamina-Akebou",
+              "isChefLieu": true,
+              "localities": [
+                "Adikrom",
+                "Afidégnigba",
+                "Abédipé",
+                "Ananai-kopé",
+                "Azanoubui",
+                "Azigo",
+                "Kamina",
+                "Tomégbé",
+                "Wawa I",
+                "Wawa II",
+                "Wadanyi"
+              ]
+            },
+            {
+              "name": "Seregbene",
+              "isChefLieu": false,
+              "localities": [
+                "Brada",
+                "Danyigan",
+                "Fon",
+                "Kabagni",
+                "Megbeadjre",
+                "Saraga",
+                "Sérégbéné"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Maritime",
+      "communes": [
+        {
+          "name": "Ave 1",
+          "chefLieuCanton": "Keve",
+          "cantons": [
+            {
+              "name": "Keve",
+              "isChefLieu": true,
+              "localities": [
+                "Afiadenyigba",
+                "Agbozome",
+                "Agotimé",
+                "Amaké",
+                "Anyron",
+                "Agogomé",
+                "Atiyime",
+                "Avedome",
+                "Avevoin",
+                "Awatome",
+                "Howuieve",
+                "Keve",
+                "Dangbuikopé",
+                "Loomé",
+                "Sevakpota",
+                "Tonouvée",
+                "Vakpo",
+                "Vouiyimée",
+                "Wuto",
+                "Vometchin",
+                "Zogbépimée",
+                "Gbessakopée"
+              ]
+            },
+            {
+              "name": "Zolo",
+              "isChefLieu": false,
+              "localities": [
+                "Edzi",
+                "Alowogbé",
+                "zolo",
+                "Vodome",
+                "Tsiviepe",
+                "Yope",
+                "Zebede",
+                "Dzogadzé",
+                "Tsiviepé - Vodomé",
+                "Tové ou Agbedoekopé",
+                "Todomé",
+                "Fedemé"
+              ]
+            },
+            {
+              "name": "Tovegan",
+              "isChefLieu": false,
+              "localities": [
+                "Tovegan",
+                "Koudassi-Gare",
+                "Agbessia",
+                "Segbedzikopé (Amedowinyi)",
+                "Baka Kopé",
+                "Hékpé",
+                "Avégo",
+                "Agbatchi",
+                "Dzidokpui",
+                "Akutsavi",
+                "Kpedeto",
+                "Lomoe",
+                "Fokpo I",
+                "Fokpo II",
+                "Amednyrope",
+                "Ego-Kopé",
+                "Eklu-Kopé",
+                "Didrive",
+                "Have",
+                "Gabi",
+                "Fialonu",
+                "Klobave",
+                "Makumavo",
+                "Foguegue",
+                "Anyave",
+                "Agonyo-Kopé",
+                "Adigbli-kopé",
+                "Agobaba",
+                "Nyitakpo",
+                "Youdassi-Gbogamé",
+                "Kpetavi",
+                "Agotime-Takpla",
+                "Avoukopé",
+                "Agbo Kopé",
+                "Aziafo Kopé",
+                "Agrona-Kopé",
+                "Touké",
+                "Alagbakopé",
+                "Tédahoée",
+                "Assi-kopé",
+                "Agbo-Kopé"
+              ]
+            },
+            {
+              "name": "Assahoun",
+              "isChefLieu": false,
+              "localities": [
+                "Assahoun",
+                "Attituwui",
+                "Ando-yoto",
+                "Dzegba-kondji",
+                "Ando-bedo",
+                "Ando-centre",
+                "Atti-apedokoe",
+                "Agotimé (Agohomé)",
+                "Toumonou",
+                "Agbadjanaké",
+                "Batoumé",
+                "Atti-atovou",
+                "Nyamassiva",
+                "Fiakondji",
+                "Atsekopé",
+                "Agoklé",
+                "Akatikopé",
+                "Adekpui",
+                "Ando-Ablavé"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Ave 2",
+          "chefLieuCanton": "Noepe",
+          "cantons": [
+            {
+              "name": "Noepe",
+              "isChefLieu": true,
+              "localities": [
+                "Noepé",
+                "Adougblewou",
+                "Demimé",
+                "Atsakpo",
+                "N’Tsamé",
+                "Gofi",
+                "Azamalogo",
+                "Noepedo",
+                "Agomé"
+              ]
+            },
+            {
+              "name": "Akepe",
+              "isChefLieu": false,
+              "localities": [
+                "Attidjin",
+                "Assiamagblé",
+                "Akepedo",
+                "Yidavé",
+                "Akepé"
+              ]
+            },
+            {
+              "name": "Badja",
+              "isChefLieu": false,
+              "localities": [
+                "Badza",
+                "Dodzi",
+                "Agoudja Badza",
+                "Kouvé",
+                "Kplomegbé",
+                "Wonougba",
+                "Dokplala",
+                "Agové",
+                "Bagbe route",
+                "Bagbe village",
+                "Bagbe gare",
+                "Houve",
+                "Gokakope",
+                "Gbalaho",
+                "Dzemegbé"
+              ]
+            },
+            {
+              "name": "Apeyeme",
+              "isChefLieu": false,
+              "localities": [
+                "Apéyémé",
+                "Kpetsumé",
+                "Agledo",
+                "Bedikpé",
+                "Attito",
+                "Aboledo",
+                "Gavo kopé",
+                "Kedji",
+                "Anna",
+                "kpodji",
+                "Atchavé",
+                "Gadjatoe",
+                "Lomnava",
+                "Kayido"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Lacs 1",
+          "chefLieuCanton": "Aneho",
+          "cantons": [
+            {
+              "name": "Lolan / Nana (Aneho)",
+              "isChefLieu": false,
+              "localities": [
+                "Adjido",
+                "Agbodji",
+                "Avemé",
+                "Badji",
+                "Dégbénou",
+                "Djamadji-Ella",
+                "Djossi",
+                "Fantékomé",
+                "Flamani",
+                "Kinmide Kondji",
+                "Kpota",
+                "Landjo",
+                "Légbanou",
+                "Manya",
+                "Messan Kondji",
+                "Nlèssi",
+                "Payimé",
+                "Sokou Kondji",
+                "Vodougbé",
+                "Yessuvito",
+                "Zébé",
+                "Zongo"
+              ]
+            },
+            {
+              "name": "Glidji",
+              "isChefLieu": false,
+              "localities": [
+                "Agokpame",
+                "Agouegan",
+                "Assou-Kopé",
+                "Glidji",
+                "Sigbehoue",
+                "Zalive",
+                "Zowla Kpoguede",
+                "Zowlagan"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Lacs 2",
+          "chefLieuCanton": "Aklakou",
+          "cantons": [
+            {
+              "name": "Aklakou",
+              "isChefLieu": true,
+              "localities": [
+                "Agbanakin",
+                "Aklakou",
+                "Atoueta",
+                "Azimedossou",
+                "Azimegan",
+                "Djeta",
+                "Hetchavi",
+                "Hlande",
+                "Melonkou",
+                "Sakpovo",
+                "Seko",
+                "Sivame",
+                "Zanve"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Lacs 3",
+          "chefLieuCanton": "Agbodrafo",
+          "cantons": [
+            {
+              "name": "Agbodrafo",
+              "isChefLieu": true,
+              "localities": [
+                "Afiadegnigban",
+                "Agbata I",
+                "Agbata II",
+                "Agbavi",
+                "Agbodan-Kopé",
+                "Agbodrafo",
+                "Agovoudou",
+                "Amedehoeve",
+                "Dague",
+                "Devikinme",
+                "Gbodjome",
+                "Goumou Kope",
+                "Kpeme",
+                "Kpessi",
+                "Kpogan-Agbetiko",
+                "Nimanya",
+                "Sewa Tchri Kope",
+                "Togo Komé",
+                "Aoudjigbe Kopé",
+                "Batekopé"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Lacs 4",
+          "chefLieuCanton": "Anfoin",
+          "cantons": [
+            {
+              "name": "Anfoin",
+              "isChefLieu": true,
+              "localities": [
+                "Adjove",
+                "Adoukowe",
+                "Anfoin",
+                "Apeto Kondji",
+                "Gabiam",
+                "Hangoume",
+                "Koliafo",
+                "Melly Djigbe",
+                "Melly Dome",
+                "Tokpo"
+              ]
+            },
+            {
+              "name": "Fiata",
+              "isChefLieu": false,
+              "localities": [
+                "Fiata",
+                "Aname Kpodji",
+                "Aname Agbagame",
+                "Avele",
+                "Ganave Pédakondji",
+                "Zogbegan"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Bas Mono 1",
+          "chefLieuCanton": "Afagnan",
+          "cantons": [
+            {
+              "name": "Afagnan",
+              "isChefLieu": true,
+              "localities": [
+                "Afagnan Gbleta Atchadome",
+                "Afagnan Gbleta Madeome",
+                "Afagnan Gbleta Kpoteme",
+                "Afagnagan",
+                "Kpessou",
+                "Momegbave",
+                "Akakpo Kondji",
+                "Gaoutome"
+              ]
+            },
+            {
+              "name": "Agome-Glozou",
+              "isChefLieu": false,
+              "localities": [
+                "Agbetiko",
+                "Agome Glozou",
+                "Agome Seva",
+                "Alouenou Kpeteto",
+                "Sbatonou",
+                "Gbandidi",
+                "Adame",
+                "Aveve",
+                "Kpondave",
+                "Sakpove"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Bas Mono 2",
+          "chefLieuCanton": "Attitogon",
+          "cantons": [
+            {
+              "name": "Attitogon",
+              "isChefLieu": true,
+              "localities": [
+                "Attitogon",
+                "Attive",
+                "Avoutokpa",
+                "Masseda",
+                "Mawoussi",
+                "Tannou",
+                "Logowome"
+              ]
+            },
+            {
+              "name": "Hompou",
+              "isChefLieu": false,
+              "localities": [
+                "Hompou",
+                "Agli Kopé",
+                "Djakpo Kondji",
+                "Ayipoé Kopé",
+                "Jacob Kopé",
+                "Houndebakin Kopé",
+                "Tonato Condji",
+                "Adanconou Condji",
+                "Amouzou Glita",
+                "Gnagbodjo Kopé",
+                "Sossou Gbowoe Kopé",
+                "Djakpassou Kopé",
+                "Wonekodjo Kopé",
+                "Sonlessomé Kopé",
+                "Fangnikossou",
+                "Amouzou Yokpo Kopé",
+                "Juge Kopé",
+                "Biosse Kopé"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Vo 1",
+          "chefLieuCanton": "Vogan",
+          "cantons": [
+            {
+              "name": "Vo-Koutime",
+              "isChefLieu": false,
+              "localities": [
+                "Koutimé",
+                "Mamissi",
+                "Atchansi",
+                "Vo Tokpli",
+                "Kponou",
+                "Adjobogou",
+                "Atchandomé",
+                "Attisogbé",
+                "Djekotoé",
+                "Djavemé",
+                "Boko"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "",
+          "chefLieuCanton": "Vogan",
+          "cantons": [
+            {
+              "name": "Vogan",
+              "isChefLieu": true,
+              "localities": [
+                "Agbemavo",
+                "Agbokou Kondji",
+                "Agbopé",
+                "Amoindi",
+                "Assiko",
+                "Atapé",
+                "Adjrigo",
+                "Bamé",
+                "Commandant Kondji",
+                "Doumakpoé",
+                "Gbekemé",
+                "Gendarmerie",
+                "Hôpital",
+                "kopo",
+                "Lycée",
+                "Missohou Kondji",
+                "Sagada",
+                "Sopé",
+                "Tomedonou Kondji",
+                "Vakpo",
+                "Vogan",
+                "Massé Kopé",
+                "Koussegbé",
+                "Legbanou Djokopé",
+                "Hedjegan",
+                "Adankpokondji",
+                "Ameyo Kopé",
+                "Vo Dabou",
+                "Pedakondji",
+                "Kéta Hounlokoé",
+                "Afidegnigban",
+                "Sagadakopé",
+                "Logogba",
+                "Afowouimé",
+                "Nyivé Agblegé",
+                "Wogba",
+                "Sokomé",
+                "Tovemé",
+                "Apeti kopé",
+                "Hangbakoé",
+                "Atsou Kopé",
+                "Tokoindji",
+                "Live",
+                "Kpotavé",
+                "Hedjé",
+                "Hedjekpoé",
+                "Agouti kopé",
+                "Légbanou",
+                "Glevé",
+                "kpetemé"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Vo 2",
+          "chefLieuCanton": "Togoville",
+          "cantons": [
+            {
+              "name": "Togoville",
+              "isChefLieu": true,
+              "localities": [
+                "Togoville",
+                "Adjome Badougbe",
+                "Keta badougbe",
+                "Keta agbantokope",
+                "Ekpui"
+              ]
+            },
+            {
+              "name": "Anyronkope",
+              "isChefLieu": false,
+              "localities": [
+                "Anyironkope",
+                "Djankèssè",
+                "Kéta Akoda",
+                "Kouénou"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Vo 3",
+          "chefLieuCanton": "Dzrekpo",
+          "cantons": [
+            {
+              "name": "Dzrekpo",
+              "isChefLieu": true,
+              "localities": [
+                "Dzrekpo-centre",
+                "Dzrekpo-Yohonou",
+                "Dzrekpo Kpakpalakpenou",
+                "Dzrekpo-Hagou",
+                "Dzrekpo-Koutivimé",
+                "Dzrekpo-Atchanveglo",
+                "Dzrekpo-Apedomé",
+                "Dzrekpo Djavemé",
+                "Dzrekpo-hedomé",
+                "Dzrekpo-bas",
+                "Dzrekpo Badjenopé",
+                "Dzrekpo -Kpoguédé",
+                "Klologo-centre",
+                "Klologo Gagnon",
+                "Klologo-Mongome",
+                "Zooti-centre",
+                "Zooti-Glopé",
+                "Zooti Attetedomé",
+                "Zooti-atchanvé",
+                "Zooti-Kuessankondji",
+                "Zooti-Soko"
+              ]
+            },
+            {
+              "name": "Mome-Hounkpati",
+              "isChefLieu": false,
+              "localities": [
+                "Momé",
+                "Momé-Adjidomé",
+                "Momé-Gbedepemé",
+                "Momé-Hagou",
+                "Momé-Katihoé",
+                "Moma-Balimé",
+                "Momé-Avegluidjigan",
+                "Momé Wodzepé"
+              ]
+            },
+            {
+              "name": "Dagbati",
+              "isChefLieu": false,
+              "localities": [
+                "Dagbati",
+                "Asso",
+                "Attivé-Kossidame",
+                "Atsetsi",
+                "Atetemé",
+                "Ahonkpé",
+                "Agotekpé",
+                "Agbedehonou",
+                "Koussin",
+                "Kpotavé-avia",
+                "Kpeyidji",
+                "Tchadomé"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Vo 4",
+          "chefLieuCanton": "Akoumape",
+          "cantons": [
+            {
+              "name": "Akoumape",
+              "isChefLieu": true,
+              "localities": [
+                "Akoumapé Assiko",
+                "Akoumapé Doulassa",
+                "Akoumapé Atsanvé",
+                "Akoumapé",
+                "Hahotoé",
+                "Koveto",
+                "Nimabio",
+                "Gnita",
+                "Tigoé",
+                "Akatsan"
+              ]
+            },
+            {
+              "name": "Sevagan",
+              "isChefLieu": false,
+              "localities": [
+                "Sevagan",
+                "Akodessewa",
+                "Tchidemé",
+                "Kpotossou-hédjé",
+                "Ttchilimé",
+                "Bebemé",
+                "Apenyigbé",
+                "Sevatonou",
+                "Guegledji",
+                "Azignekpodji",
+                "Kpoguédé",
+                "Kpota",
+                "Tavloukamé",
+                "Kopéyéyé",
+                "Siakado",
+                "Kogboé",
+                "Kponvemé",
+                "Watikopé",
+                "Agbleta"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Yoto",
+          "chefLieuCanton": "Tabligbo",
+          "cantons": [
+            {
+              "name": "Ahepe",
+              "isChefLieu": false,
+              "localities": [
+                "Apédomé",
+                "Assikor",
+                "Klowla",
+                "Notsè",
+                "Akposso",
+                "Dévikémè"
+              ]
+            },
+            {
+              "name": "Amoussime",
+              "isChefLieu": false,
+              "localities": [
+                "Amoussimé-Gawou Kondji",
+                "Afatodji-Kondji",
+                "Gnawoémé",
+                "Noutonkou-Kondji",
+                "Tona-Kondji II",
+                "Akplagassou-Kondji",
+                "Ammoussimé",
+                "Adabadji Kondji II"
+              ]
+            },
+            {
+              "name": "Esse-Godjin",
+              "isChefLieu": false,
+              "localities": [
+                "Esse-Godjin",
+                "Esse-Ana",
+                "Esse-Goutinme",
+                "Esse-Gblé",
+                "Lakata",
+                "Dalagbamé",
+                "Domezé-Kopé",
+                "Temanou-Kopé",
+                "Batoé",
+                "Agboguedé",
+                "Atiyé-Kopé",
+                "Lakpadji"
+              ]
+            },
+            {
+              "name": "Gboto",
+              "isChefLieu": false,
+              "localities": [
+                "Gboto-Vodoupé",
+                "Gboto-Klohomé",
+                "Gboto-Assigamè",
+                "Gboto Kossidamé",
+                "Gboto-Zévé",
+                "Gboto-Atchamé"
+              ]
+            },
+            {
+              "name": "Kini-Kondji",
+              "isChefLieu": false,
+              "localities": [
+                "Kini Kondji",
+                "Sikpé Adegou",
+                "Awouté Kondji",
+                "Wogblavi Kondji",
+                "Amblesso Kondji",
+                "Tona Kondji I"
+              ]
+            },
+            {
+              "name": "Kouve",
+              "isChefLieu": false,
+              "localities": [
+                "Vatekpo",
+                "Gnamassivé",
+                "Adzotofé",
+                "Gado",
+                "Gboli",
+                "Badougbé",
+                "Lom",
+                "Lom Nava",
+                "Banou",
+                "Atsapé",
+                "Dadavé",
+                "Dedji",
+                "Tsinoukomé",
+                "Dopigbé",
+                "Atran",
+                "Dafo",
+                "Logotomé",
+                "Kouvé"
+              ]
+            },
+            {
+              "name": "Sedome",
+              "isChefLieu": false,
+              "localities": [
+                "Agbossehoé",
+                "Agodomé",
+                "Dzrèkpon",
+                "Hognon-Kondji",
+                "Kodéhoé",
+                "Tomety- Kondji",
+                "Togodo",
+                "Zouvi",
+                "Sikpe-Afidegnon",
+                "Sédomé"
+              ]
+            },
+            {
+              "name": "Tabligbo",
+              "isChefLieu": true,
+              "localities": [
+                "Zébé",
+                "Sexonou Kondji",
+                "Tahé",
+                "Afonouvi Komé",
+                "Cité A",
+                "Akpadjavi-Kondji",
+                "Badé Kopé",
+                "Cité B",
+                "Wogba Kondji",
+                "Zongo",
+                "Agbo Komé",
+                "N'tifafa Komé",
+                "Ga Kondji",
+                "Tabligbo",
+                "Messegan Kondji",
+                "Sewavikopé",
+                "Agnono komé",
+                "Akpané-Kopé"
+              ]
+            },
+            {
+              "name": "Tchekpo",
+              "isChefLieu": false,
+              "localities": [
+                "Tchêkpo Anagali",
+                "Tchêkpo-Dedekpoé Tchêkpo Devé Djigbé",
+                "Tchêkpo Devé Apéyémé",
+                "Esse Zogbedji",
+                "Esse Nadjé",
+                "Tchékpo Madoavé"
+              ]
+            },
+            {
+              "name": "Tokpli",
+              "isChefLieu": false,
+              "localities": [
+                "Tokpli",
+                "Akladjenou",
+                "Sika Kondji",
+                "Atakpamédé",
+                "Assou kondji",
+                "Afikou Kondji",
+                "Afatondji Kondji"
+              ]
+            },
+            {
+              "name": "Zafi",
+              "isChefLieu": false,
+              "localities": [
+                "Yoto-Kopé",
+                "Kpondavé",
+                "Zafi Hetctavi",
+                "Zafi Tsrami",
+                "Zafi Doko"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Zio 1",
+          "chefLieuCanton": "Tsevie",
+          "cantons": [
+            {
+              "name": "Tsevie",
+              "isChefLieu": true,
+              "localities": [
+                "Adanlokpodji",
+                "Adiakpo",
+                "Agbalipe",
+                "Assiama",
+                "Begbe",
+                "Deve",
+                "Didome",
+                "Hetsiavi",
+                "Kpali",
+                "Kpatefi",
+                "N’Danyi",
+                "Tekanyi",
+                "Tsiape",
+                "Wuagba",
+                "Weme",
+                "Boloumodji",
+                "CEG de la paix",
+                "Bleve",
+                "Daviemondji",
+                "Dalavemodji",
+                "Deme",
+                "Akaveme",
+                "Manoguiakpo",
+                "Akakpokondji (Wouto)",
+                "Zongo"
+              ]
+            },
+            {
+              "name": "Gbatope",
+              "isChefLieu": false,
+              "localities": [
+                "Gbatope",
+                "Kodzo",
+                "Have",
+                "Adangbe",
+                "Gati Agodou",
+                "Gati Soun",
+                "Fongbe Apedome",
+                "Fongbe Dzogbedzi",
+                "Yobome",
+                "Yobo Sedzro",
+                "Ezo",
+                "Hove",
+                "Davedi"
+              ]
+            },
+            {
+              "name": "Gblainvie",
+              "isChefLieu": false,
+              "localities": [
+                "Gblainvie",
+                "Avlata",
+                "Kpenou",
+                "Toumali",
+                "Apessime",
+                "Donon",
+                "Kpedome",
+                "Woukpe",
+                "He",
+                "Djogbedji",
+                "Kpota",
+                "Hedjegni",
+                "Tsati",
+                "Avedje",
+                "Dedje",
+                "Kloukpe-Gblainvie",
+                "Kloukpe-Djogbedji",
+                "Kpoguede-centre",
+                "Kpoguere Djogbedji",
+                "Sekope",
+                "Awazikope",
+                "Notsekpe",
+                "Atsave",
+                "Dafolegname"
+              ]
+            },
+            {
+              "name": "Abobo",
+              "isChefLieu": false,
+              "localities": [
+                "Abobo",
+                "Abobo Kpoguede",
+                "Dekpo-Boklotsi",
+                "Ligokope",
+                "Abobo Ziogba",
+                "Logoe",
+                "Sagonou",
+                "Zegle",
+                "Lebe",
+                "Abodiave",
+                "Avetah",
+                "Yogon",
+                "Nyamadji",
+                "Lowoe",
+                "Ketapui",
+                "Ameleki",
+                "Atitetigome",
+                "Adidome"
+              ]
+            },
+            {
+              "name": "Dalave",
+              "isChefLieu": false,
+              "localities": [
+                "Dalave",
+                "Agoute",
+                "Ledikope",
+                "Djove",
+                "Heve",
+                "Lomegnonkope",
+                "Fiogble",
+                "Agbadovinou",
+                "Hagblevou",
+                "Kladjeme",
+                "Tonoukouti",
+                "Have",
+                "Sewoeve",
+                "Adjogidi-Ayeto"
+              ]
+            },
+            {
+              "name": "Davie",
+              "isChefLieu": false,
+              "localities": [
+                "Davie",
+                "Asome",
+                "Tekpo",
+                "Adetikope",
+                "Djogbe",
+                "Tsikplonoukondji",
+                "Bayeme",
+                "Kadekope",
+                "Agoudavikope",
+                "Tsive",
+                "Gbogan Kope",
+                "Agbedevi Kope",
+                "Djadou",
+                "Kope",
+                "Anyave"
+              ]
+            },
+            {
+              "name": "Djagble",
+              "isChefLieu": false,
+              "localities": [
+                "Achikoe",
+                "Akodessawa",
+                "Amelibome",
+                "Ananape",
+                "Deve",
+                "Gbamakope",
+                "Heti",
+                "Hlankope",
+                "Kleme",
+                "Klobateme",
+                "Kodeme",
+                "Djagble (Kpota)",
+                "Plakome",
+                "Pokuidji",
+                "Zovadje",
+                "Adjidome"
+              ]
+            },
+            {
+              "name": "Kpome",
+              "isChefLieu": false,
+              "localities": [
+                "Kpome Apeyeme",
+                "Agome",
+                "Djogblakope",
+                "Tansi",
+                "Tsame",
+                "Akadjame",
+                "Tokpanou"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Zio 2",
+          "chefLieuCanton": "Agbelouve",
+          "cantons": [
+            {
+              "name": "Agbelouve",
+              "isChefLieu": true,
+              "localities": [
+                "Agbelouve",
+                "Avedjé",
+                "Kanyikpedji",
+                "Adokpoé",
+                "Kpevego",
+                "Agbodjekpoé I",
+                "Agbodjekpoé II",
+                "Nyigbé",
+                "Todomé",
+                "Gamé Kové",
+                "Begbé",
+                "Game Lili",
+                "Agokpala",
+                "Atikoloé",
+                "Adjoni kopé",
+                "Tokpévia",
+                "Kotso Kopé",
+                "Kodjé",
+                "Aké",
+                "Fokpé",
+                "Kplaba Aflagbé",
+                "Kplaba Mayikou",
+                "Tsito",
+                "Adzralakopé",
+                "Hagbem",
+                "Kouniko",
+                "Logové",
+                "Atiho",
+                "Lonvo",
+                "Awati",
+                "Agokpé",
+                "Akpavekopé",
+                "Woutou",
+                "Gavikopé",
+                "Atitoé",
+                "Datiho",
+                "Gamé Nyativé",
+                "Lomnava",
+                "Abolodji",
+                "Akakpodjekopé",
+                "Kpoklolo",
+                "Takpo",
+                "Foulanikondji",
+                "Wolokopé",
+                "Danti",
+                "Akpadzekopé",
+                "Aziflegbé",
+                "Agblevé",
+                "Nyativé"
+              ]
+            },
+            {
+              "name": "Game",
+              "isChefLieu": false,
+              "localities": [
+                "Game Seva",
+                "Ayakope",
+                "Gamegble",
+                "Agamahe",
+                "Trekpedzi",
+                "Boga",
+                "Akotokope",
+                "Motsi",
+                "Blakpa",
+                "Haho-Kpessime",
+                "Agbleve",
+                "Akati",
+                "Tovi",
+                "Kpetoe",
+                "Kogbe",
+                "Djagble",
+                "Kpowli",
+                "Lom nava",
+                "Togba",
+                "Bedjeme",
+                "Doglobo",
+                "Ahave",
+                "Tove",
+                "Hakedji",
+                "Zado-Kope",
+                "Afougadji",
+                "Vouley",
+                "Kpakpatowou"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Zio 3",
+          "chefLieuCanton": "Gape-Centre",
+          "cantons": [
+            {
+              "name": "Gape-Centre",
+              "isChefLieu": true,
+              "localities": [
+                "Wonougba",
+                "Bani kope",
+                "Gape",
+                "Deve",
+                "Kpedzi",
+                "Dzatikpo",
+                "Aholou Kope",
+                "Bani Kopé",
+                "Devé",
+                "Aholou Kopé",
+                "Hlihagbé",
+                "Anazivé",
+                "Nyassivé",
+                "Agodokpé",
+                "Tsikalin",
+                "Gapé Kové",
+                "Gapé Centre",
+                "Togodoé",
+                "Agaza",
+                "Aloyi",
+                "Adzido",
+                "Avelebé",
+                "Avegan",
+                "Atchanvé",
+                "Sagodeké",
+                "Zevé",
+                "Etoé",
+                "Frangadua",
+                "Tokpli",
+                "Tsingoé",
+                "Kpevé",
+                "Fomekponowoé",
+                "Guindji",
+                "Dekamé",
+                "Djakpo",
+                "Nyanetsi",
+                "Adamkodji",
+                "Tavekoemé",
+                "Glozoukopé",
+                "Mavegan",
+                "Batekpo",
+                "Bidikopetokplakopé (Atsanvé)",
+                "Koubinoukoé",
+                "Djatimé",
+                "Agokpoé",
+                "Amekpé",
+                "Kpeyi",
+                "Doevé",
+                "Lokpa kopé",
+                "Aklassoukopé",
+                "Wlomé",
+                "Agbetim",
+                "Dekpo",
+                "Bedjemé",
+                "Azi Kopé",
+                "Tutu kopé",
+                "Assikewé",
+                "Dahumé",
+                "Tonoumassé",
+                "Egbé",
+                "Lokoudopé",
+                "Adjaato",
+                "Kové",
+                "Darekpé",
+                "Djavemé",
+                "Wouvé",
+                "Dedeké",
+                "Lotoegodo"
+              ]
+            },
+            {
+              "name": "Gape-Kpodji",
+              "isChefLieu": false,
+              "localities": [
+                "Gape-Kpodzi",
+                "Agokope",
+                "Agotideke",
+                "Kpedome",
+                "Akpakpedome",
+                "Alokpa",
+                "Atiketoe",
+                "Batoume",
+                "Dafolenyame",
+                "Dokope",
+                "Dzogbekope",
+                "Kpetoe",
+                "Tsiyeko",
+                "Tsoeta",
+                "Wueve",
+                "Yrodo"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Zio 4",
+          "chefLieuCanton": "Kovie",
+          "cantons": [
+            {
+              "name": "Kovie",
+              "isChefLieu": true,
+              "localities": [
+                "Kovie",
+                "Tedo (Ananissime)",
+                "Atinve",
+                "Dzemeke (Sevexo)",
+                "Dzogbekope",
+                "Gbave",
+                "Gbagame",
+                "Gokakope",
+                "Koepedo",
+                "Tsive",
+                "Seva-Gbleta",
+                "Dzogbeto",
+                "Kpedji",
+                "Alagbadza",
+                "Bame",
+                "Agbalaho",
+                "Atide",
+                "Demime",
+                "Ablotri",
+                "Agoutovego"
+              ]
+            },
+            {
+              "name": "Mission-Tove",
+              "isChefLieu": false,
+              "localities": [
+                "Mission-Tove",
+                "Apedome",
+                "Adidome",
+                "Apetsito",
+                "Kpala",
+                "Koyito",
+                "Togblekope",
+                "Agosito",
+                "Moe Kope",
+                "Gbedzetsan",
+                "Djogbekope",
+                "Ntsame",
+                "Agome"
+              ]
+            },
+            {
+              "name": "Bolou",
+              "isChefLieu": false,
+              "localities": [
+                "Kpeta",
+                "Klokpoe",
+                "Gatigble",
+                "Agbadome",
+                "Ativeme",
+                "Bolougan",
+                "Adanto",
+                "Bolou Kpeme",
+                "Alokoegbe",
+                "Kpota",
+                "Dekpo",
+                "Agomoenou",
+                "Kpodoave"
+              ]
+            },
+            {
+              "name": "Wli",
+              "isChefLieu": false,
+              "localities": [
+                "Wli Apedome",
+                "Mivakpo",
+                "Ziowunu",
+                "Kouahoe",
+                "Meduime",
+                "Ziapeme",
+                "Bongbe",
+                "Kouve",
+                "Hededzi Kope",
+                "Wueme"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Dagl",
+      "communes": [
+        {
+          "name": "Golfe 1",
+          "chefLieuCanton": "Be",
+          "cantons": [
+            {
+              "name": "Be-Est",
+              "isChefLieu": false,
+              "localities": [
+                "Ablogame",
+                "Adakpame",
+                "Akodessewa",
+                "Anthonio Nétimé",
+                "Attiégou",
+                "Bè Ahligo",
+                "Bè Apéyémé",
+                "Bè Hédjé",
+                "Bè Kpota",
+                "Kanyikopé",
+                "Kélégougan",
+                "Klobatamé",
+                "Kotokou Kondji",
+                "N’tifafa Komé",
+                "Souza Nétimé",
+                "Wété"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Golfe 2",
+          "chefLieuCanton": "Hedzranawoe",
+          "cantons": [
+            {
+              "name": "Be-Centre",
+              "isChefLieu": false,
+              "localities": [
+                "Hédzranawoé",
+                "Kégué",
+                "Tokoin Aéroport",
+                "Tokoin Tamé",
+                "Tokoin Wuiti"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Golfe 3",
+          "chefLieuCanton": "Doumassesse",
+          "cantons": [
+            {
+              "name": "Be-Ouest",
+              "isChefLieu": false,
+              "localities": [
+                "Caisse Nationale de Sécurité Sociale",
+                "Dogbeavou-Gbonvié",
+                "Doumassessé",
+                "Lome II Massohoin",
+                "Tokoin Atchanti",
+                "Tokoin Elavagnon Lycee",
+                "Université de Lomé"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Golfe 4",
+          "chefLieuCanton": "Amoutive",
+          "cantons": [
+            {
+              "name": "Amoutive",
+              "isChefLieu": true,
+              "localities": [
+                "Abobokomé",
+                "Abové",
+                "Adawlato",
+                "Adoboukomé",
+                "Amoutivé",
+                "Bassadji",
+                "Bè Klikamé",
+                "Beniglato",
+                "Biossé",
+                "Doulassamé",
+                "Kodjoviakopé",
+                "Lom nava",
+                "N’tifafakome",
+                "Nyékonakpoé",
+                "Octaviano-Netimé",
+                "Tokoin Gbadago",
+                "Tokoin Hôpital",
+                "Tokoin Ouest Kodomé",
+                "Wétrivi Kondji",
+                "Sanguera",
+                "Freau-Jardin"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Golfe 5",
+          "chefLieuCanton": "Aflao-Gakli",
+          "cantons": [
+            {
+              "name": "Aflao-Gakli",
+              "isChefLieu": true,
+              "localities": [
+                "Casablanca",
+                "Akossombo",
+                "Aflao-Gakli",
+                "Agbalepedogan",
+                "Avenou-Batome",
+                "Totsivi-Gblinkome",
+                "Totsigan",
+                "Adidoade",
+                "Tokoin-Solidarite",
+                "Avedji-Telessou",
+                "Avedji-Anyigbe",
+                "Soviepe",
+                "Adidogome Teshie",
+                "Hetsavi-Wessome",
+                "Amadahome",
+                "Apedokoe",
+                "Legbanou",
+                "Awatame",
+                "Gblenkome"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Golfe 6",
+          "chefLieuCanton": "Baguida",
+          "cantons": [
+            {
+              "name": "Baguida",
+              "isChefLieu": true,
+              "localities": [
+                "Gbétsogbé",
+                "Toroba",
+                "N'do-kope",
+                "Zilito ( Adamavo)",
+                "Logoti",
+                "Baguida",
+                "Avepozo",
+                "Kossi-gah",
+                "Agodeke",
+                "Kpogan",
+                "Boboloe",
+                "Devego"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Golfe 7",
+          "chefLieuCanton": "Aflao-Sagbado",
+          "cantons": [
+            {
+              "name": "Aflao-Sagbado",
+              "isChefLieu": true,
+              "localities": [
+                "Sagbado-Kpessoudji",
+                "Sagbado-Avoemé",
+                "Klemé",
+                "Wongomé",
+                "Lankouvi",
+                "Yokoé",
+                "Wonyomé",
+                "Apedokoé Ouest",
+                "Awatamé",
+                "Glinkomé",
+                "Segbé",
+                "Agokpanou",
+                "Apedokoe-Gbomame",
+                "Akato-Viepé"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Agoe-Nyive 1",
+          "chefLieuCanton": "Agoe-Nyive",
+          "cantons": [
+            {
+              "name": "Agoe-Nyive",
+              "isChefLieu": true,
+              "localities": [
+                "Aveyeme",
+                "Togome",
+                "Adougba",
+                "Houmbi",
+                "Kitidjan",
+                "Atsanve centre",
+                "Kleve-Demakpoé",
+                "Fiovi",
+                "Logope",
+                "Kpatefi 1",
+                "Kpatefi 2",
+                "Adido dokpo",
+                "Apelebuime",
+                "Nyiveme centre",
+                "Totsi cacaveli",
+                "Nyiveme Totsi",
+                "Anomé",
+                "Elavanyon",
+                "Apenyigbi",
+                "Nyiveme Gbonvé",
+                "Agbodeka-kopé",
+                "Telessou",
+                "Alah-kopé",
+                "Gbonvié",
+                "Gozan-kopé",
+                "Houmbigblé",
+                "Logopé",
+                "Djomakou",
+                "Alafia kopé",
+                "Aho kopé",
+                "Anokui",
+                "Agbodjalou kopée",
+                "Agbodo-kopé",
+                "Bessé",
+                "Nyamassigan",
+                "Nyamassivi",
+                "Sogbossito",
+                "Boto kopé",
+                "Agoe nyive",
+                "Demakpoe",
+                "Ahoukpoe",
+                "Zongo",
+                "Zilidzi",
+                "Agbagno woassi"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Agoe-Nyive 2",
+          "chefLieuCanton": "Legbassito",
+          "cantons": [
+            {
+              "name": "Legbassito",
+              "isChefLieu": true,
+              "localities": [
+                "Assiko",
+                "Silivi-kopé",
+                "Madjikpeto",
+                "Zovadjin",
+                "Agossito",
+                "Legbassito",
+                "Kove-Sivagno",
+                "Kove – Ahondjo-kopé",
+                "Atieme",
+                "Danliko",
+                "Danlime",
+                "Amadenta",
+                "Amadenta-Anaglikopé",
+                "Doute kopé",
+                "Atieme-Ahonkpoé",
+                "Ahonkpoé",
+                "Bokpoko",
+                "Avinato",
+                "Yohonou",
+                "Kpogli-kopé"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Agoe-Nyive 3",
+          "chefLieuCanton": "Vakpossito",
+          "cantons": [
+            {
+              "name": "Vakpossito",
+              "isChefLieu": true,
+              "localities": [
+                "Vakpossito"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Agoe-Nyive 4",
+          "chefLieuCanton": "Togblekope",
+          "cantons": [
+            {
+              "name": "Togblekope",
+              "isChefLieu": true,
+              "localities": [
+                "Kotokoli zongo",
+                "Haoussa zongo",
+                "Togblé kopé",
+                "Akoin",
+                "Alinka-Kopé",
+                "Fidoukpui",
+                "Dikame",
+                "Kouzan kopé",
+                "Tovou Ganou (awito)",
+                "Guenou-kopé",
+                "Alinka Apelebamé",
+                "Alinka nyivemé",
+                "Alinka klevé",
+                "Avoukopé",
+                "Degomé",
+                "Ditcha kopé",
+                "Fidokpui",
+                "Kpedevi-kopé",
+                "Metedenui",
+                "Togblé Atsanvé",
+                "Togblé Komi",
+                "Aveyimé",
+                "Togblé nyivemé",
+                "Zilidzi",
+                "Zogbegan"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Agoe-Nyive 5",
+          "chefLieuCanton": "Sanguera",
+          "cantons": [
+            {
+              "name": "Sanguera",
+              "isChefLieu": true,
+              "localities": [
+                "Sanguera Centre",
+                "Atigankopé",
+                "Klemé",
+                "Kohé",
+                "Afiadegnigban",
+                "Dangbessito",
+                "Klikamé",
+                "Akpaka kopé",
+                "Sanyrako",
+                "Zopomahé",
+                "Zousimé",
+                "Nanegbé",
+                "Assigomé (Dopegno-kopé)",
+                "Vakpossito",
+                "Vogomé",
+                "Kopegan",
+                "Dekpo",
+                "Tsrokpossime",
+                "Fozui Anyigbé",
+                "Agbleliko"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Agoe-Nyive 6",
+          "chefLieuCanton": "Adetikope",
+          "cantons": [
+            {
+              "name": "Adetikope",
+              "isChefLieu": true,
+              "localities": [
+                "Adétikopé"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
